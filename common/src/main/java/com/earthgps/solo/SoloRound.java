@@ -11,7 +11,7 @@ import com.earthgps.geo.DistanceCalculator;
 import com.earthgps.geo.MercatorProjection.GpsCoords;
 import com.earthgps.geo.OfflineCountryLocator;
 import com.earthgps.http.NominatimGeocoder;
-import com.earthgps.http.OpenMeteoClient;
+import com.earthgps.http.WeatherClient;
 import com.earthgps.http.WikipediaService;
 import com.earthgps.net.AtmosphereSyncPayload;
 import com.earthgps.net.MpPayloads;
@@ -81,7 +81,7 @@ public final class SoloRound {
     private static final TicketType SPAWN_TICKET = new TicketType(200L, TicketType.FLAG_LOADING);
 
     private final EarthGpsContext ctx;
-    private final OpenMeteoClient meteoClient;
+    private final WeatherClient weatherClient;
     private final SoloArenaCleaner cleaner = new SoloArenaCleaner();
     private final SoloLanternLight lanternLight = new SoloLanternLight();
     private final SoloApocalypseController apocController = new SoloApocalypseController();
@@ -140,7 +140,7 @@ public final class SoloRound {
 
     public SoloRound(EarthGpsContext ctx) {
         this.ctx = ctx;
-        this.meteoClient = new OpenMeteoClient(ctx::httpClient);
+        this.weatherClient = new WeatherClient(ctx::httpClient);
     }
 
     public void onServerStarted(MinecraftServer server) {
@@ -1066,14 +1066,14 @@ public final class SoloRound {
                     resolved = SoloLocationResolver.resolveStreetPoint(ctx.httpClient(), entry, pointSeed);
                 }
                 SoloRoundEvents.PreparedEvents preparedEvents = SoloRoundEvents.prepare(
-                        meteoClient, eventChances, pointSeed, resolved.lat(), resolved.lon());
+                        weatherClient, eventChances, pointSeed, resolved.lat(), resolved.lon());
                 String cc = landmark != null ? landmark.countryCode() : entry.countryCode();
                 String cityEn = landmark != null ? landmark.cityEn() : entry.nameEn();
                 String cityRu = landmark != null ? landmark.cityRu() : entry.nameRu();
                 String countryEn = landmark != null ? landmark.countryEn() : entry.countryEn();
                 String countryRu = landmark != null ? landmark.countryRu() : entry.countryRu();
                 SoloShopIntel.RoundIntel preparedIntel = SoloShopIntel.prepare(
-                        ctx.httpClient(), meteoClient, preparedEvents.meteo(),
+                        ctx.httpClient(), weatherClient, preparedEvents.meteo(),
                         resolved.lat(), resolved.lon(), cc, cityEn, cityRu, countryEn, countryRu,
                         preparedEvents.forceWinter());
                 WikipediaService.WikiSummary finalWiki = wiki;

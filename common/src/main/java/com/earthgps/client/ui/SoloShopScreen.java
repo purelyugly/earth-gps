@@ -3,7 +3,7 @@ package com.earthgps.client.ui;
 import com.earthgps.client.ClientAtmosphere;
 import com.earthgps.client.ClientKeybinds;
 import com.earthgps.client.ClientShopState;
-import com.earthgps.http.OpenMeteoClient;
+import com.earthgps.http.WeatherClient;
 import com.earthgps.net.SoloRoundPayloads.ExpandDir;
 import com.earthgps.net.SoloRoundPayloads.ExpandStatus;
 import com.earthgps.net.SoloRoundPayloads.MatchConfig;
@@ -476,7 +476,7 @@ final class SoloShopScreen extends AnimatedScreen {
             return;
         }
 
-        String utcStr = OpenMeteoClient.formatUtcOffset(sync.utcOffsetSeconds());
+        String utcStr = WeatherClient.formatUtcOffset(sync.utcOffsetSeconds());
         int uw = SoloShopCardDraw.drawChip(g, font, ix, iy, SoloShopCardDraw.ACCENT_TIMEZONE, utcStr);
         g.text(font, font.plainSubstrByWidth(txt("tz.band_active").getString(), Math.max(30, iw - uw - 8)),
                 ix + uw + 8, iy + 4, UiTheme.textMuted(), false);

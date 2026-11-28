@@ -52,7 +52,7 @@ Map data: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyrigh
 
 ## Installation
 
-Check [GitHub Releases](https://github.com/purelyugly/earth-gps/releases) for packaged builds. Until a release is available, [build the mod from source](#building-from-source).
+Download packaged builds from [GitHub Releases](https://github.com/purelyugly/earth-gps/releases), or [build the mod from source](#building-from-source).
 
 You need Java 25 and one of:
 
@@ -152,7 +152,7 @@ Operator commands (teleporting and generation need operator permissions):
 
 ## Online services and privacy
 
-EarthGPS uses OpenStreetMap services (Nominatim, Overpass, tiles), OSRM, Wikipedia, Wikimedia Commons, and Open-Meteo. Providers receive the requesting client or server’s IP address and the data needed for each request, such as search text or coordinates. Servers you join receive a summary of your player profile.
+EarthGPS uses OpenStreetMap services (Nominatim, Overpass, tiles), OSRM, Wikipedia, Wikimedia Commons, and MET Norway (Locationforecast). Providers receive the requesting client or server’s IP address and the data needed for each request, such as search text or coordinates. Servers you join receive a summary of your player profile.
 
 Details and provider settings: [Services and data](docs/services.md).
 
@@ -168,8 +168,8 @@ On Windows: `.\gradlew.bat test build`
 
 Use the loader-specific JARs:
 
-- `fabric/build/libs/earthgps-fabric-1.0.0+mc26.3.jar`
-- `neoforge/build/libs/earthgps-neoforge-1.0.0+mc26.3.jar`
+- `fabric/build/libs/earthgps-fabric-1.0.1+mc26.3.jar`
+- `neoforge/build/libs/earthgps-neoforge-1.0.1+mc26.3.jar`
 
 ## License and credits
 
@@ -180,7 +180,8 @@ Use the loader-specific JARs:
 - Map data and tiles: [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
 - Country boundaries: [Natural Earth](https://www.naturalearthdata.com/) (public domain)
 - Place information: [Wikipedia](https://www.wikipedia.org/); images have individual licenses
-- Weather and time zones: [Open-Meteo](https://open-meteo.com/)
+- Weather: Data from [MET Norway](https://api.met.no/) (CC BY 4.0 / NLOD 2.0)
+- Time zone boundaries: [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [timezone-boundary-builder](https://github.com/evansiroky/timezone-boundary-builder) (ODbL)
 
 See [Contributing](CONTRIBUTING.md) for pull request and commit guidelines.
 

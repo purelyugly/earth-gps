@@ -41,9 +41,13 @@ The captures include shortened text excerpts from the following English Wikipedi
 
 No Wikipedia photographic thumbnail is present in these selected captures. The screenshots were saved directly by Minecraft without repainting the game, adding gameplay elements, or altering the scores.
 
-## Open-Meteo
+## Time zone boundaries
 
-Weather and time-zone information is retrieved from [Open-Meteo](https://open-meteo.com/). Its data attribution and [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/) apply. Free API access is separately governed by the provider's [terms](https://open-meteo.com/en/terms), including non-commercial-use restrictions; voluntary donations are listed as permitted. Assess a particular monetization model against those terms before deployment.
+`assets/earthgps/timezone_polygons.json` contains simplified time zone boundary polygons generated from release `2026f` (`timezones-now`) of [timezone-boundary-builder](https://github.com/evansiroky/timezone-boundary-builder), derived from OpenStreetMap data and licensed under the [Open Database License (ODbL 1.0)](https://opendatacommons.org/licenses/odbl/1-0/). Credit belongs to [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The reproducible builder script and checksums are in `tools/assets/`.
+
+## MET Norway
+
+Live weather and surface elevation are retrieved from [MET Norway](https://api.met.no/) (Locationforecast 2.0). Based on data from MET Norway, available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and the [Norwegian Licence for Open Government Data (NLOD 2.0)](https://data.norge.no/nlod/en/2.0). Access is governed by the [MET Norway Weather API Terms of Service](https://api.met.no/doc/TermsOfService), which permit commercial and non-commercial use with proper `User-Agent` identification and response caching. Local time-zone offsets and solar sunrise/sunset times are computed offline.
 
 ## Arnis
 

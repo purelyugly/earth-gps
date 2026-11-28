@@ -1,7 +1,7 @@
 package com.earthgps.solo;
 
 import com.earthgps.game.MatchLobby;
-import com.earthgps.http.OpenMeteoClient;
+import com.earthgps.http.WeatherClient;
 import com.earthgps.net.SoloRoundPayloads.SoloEvent;
 import com.earthgps.util.ServerMc;
 import net.minecraft.server.level.ServerLevel;
@@ -15,10 +15,10 @@ public final class SoloRoundEvents {
     private static final int WEATHER_DURATION_TICKS = 120_000;
     private static final long APOCALYPSE_DUSK_TICKS = 13_200L;
 
-    public record PreparedEvents(int activeMask, OpenMeteoClient.Snapshot meteo, boolean forceWinter, boolean postApocalyptic) {
+    public record PreparedEvents(int activeMask, WeatherClient.Snapshot meteo, boolean forceWinter, boolean postApocalyptic) {
         public static final PreparedEvents NONE = new PreparedEvents(0, null, false, false);
 
-        public PreparedEvents(int activeMask, OpenMeteoClient.Snapshot meteo, boolean forceWinter) {
+        public PreparedEvents(int activeMask, WeatherClient.Snapshot meteo, boolean forceWinter) {
             this(activeMask, meteo, forceWinter, false);
         }
     }
@@ -42,12 +42,12 @@ public final class SoloRoundEvents {
         return active;
     }
 
-    static PreparedEvents prepare(OpenMeteoClient meteoClient, List<Integer> chances, long pointSeed, double lat, double lon) {
+    static PreparedEvents prepare(WeatherClient weatherClient, List<Integer> chances, long pointSeed, double lat, double lon) {
         int rolled = rollEvents(chances, pointSeed);
         if (rolled == 0) return PreparedEvents.NONE;
 
-        boolean needMeteo = SoloEvent.REAL_TIME.enabledIn(rolled) || SoloEvent.REAL_WEATHER.enabledIn(rolled);
-        OpenMeteoClient.Snapshot snap = (needMeteo && meteoClient != null) ? meteoClient.fetch(lat, lon) : null;
+        boolean needWeather = SoloEvent.REAL_TIME.enabledIn(rolled) || SoloEvent.REAL_WEATHER.enabledIn(rolled);
+        WeatherClient.Snapshot snap = (needWeather && weatherClient != null) ? weatherClient.fetch(lat, lon) : null;
         if (snap == null) {
             rolled &= ~(SoloEvent.REAL_TIME.bit() | SoloEvent.REAL_WEATHER.bit());
         }
@@ -63,13 +63,13 @@ public final class SoloRoundEvents {
         if (prepared == null || prepared.activeMask() == 0) {
             return false;
         }
-        OpenMeteoClient.Snapshot snap = prepared.meteo();
+        WeatherClient.Snapshot snap = prepared.meteo();
         boolean nightLantern = false;
         boolean realTimeApplied = false;
 
         if (SoloEvent.REAL_TIME.enabledIn(prepared.activeMask()) && snap != null) {
             long localSec = Math.floorMod(Instant.now().getEpochSecond() + snap.utcOffsetSeconds(), 86_400L);
-            int ticks = OpenMeteoClient.realTimeToMinecraftTicks(localSec / 60.0, snap.sunriseMin(), snap.sunsetMin());
+            int ticks = WeatherClient.realTimeToMinecraftTicks(localSec / 60.0, snap.sunriseMin(), snap.sunsetMin());
             long current = ServerMc.dayTime(level);
             long dayBase = current - Math.floorMod(current, 24_000L);
             ServerMc.setDayTime(level, dayBase + ticks);

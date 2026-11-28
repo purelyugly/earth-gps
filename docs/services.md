@@ -10,7 +10,7 @@ Each provider receives the IP address of the client or server that made the requ
 | Nearby places and location clues | OpenStreetMap Overpass: geographic areas and place queries. |
 | Routes | OSRM service (configurable): start and destination coordinates. The default uses the FOSSGIS pedestrian dataset. Routes can differ from Minecraft terrain. |
 | Place information | Wikipedia: coordinates and article queries. Wikimedia Commons: image-license metadata and eligible thumbnails. |
-| Real weather, time, and climate | Open-Meteo: coordinates. |
+| Real weather and elevation | MET Norway Locationforecast 2.0: rounded coordinates (4 decimals). Local time zones and sunrise/sunset are computed offline. |
 | Detailed answer map | OpenStreetMap tile servers: visible tile coordinates. |
 
 Server-side features send requests from the host or server. Each client downloads its own detailed map tiles and Wikimedia thumbnails. Arnis makes its own requests during generation; see its documentation.
@@ -42,7 +42,7 @@ Address and route requests are rate-limited within the running process, and repe
 
 ## Local data
 
-- Overview maps and country boundaries are bundled. Detailed tiles are downloaded as needed and cached.
+- Overview maps, country boundaries, and time zone boundaries are bundled. Detailed tiles are downloaded as needed and cached.
 - Search and place results: `<minecraft>/config/earthgps_cache.json`.
 - Career statistics: `<minecraft>/config/earthgps/player_profile.json`. When you join an EarthGPS server, a summary (identifier, display name, gameplay statistics) is sent to it for lobby displays.
 - Remote terrain generation transfers job settings and world data through the server.

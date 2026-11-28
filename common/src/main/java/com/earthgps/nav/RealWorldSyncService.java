@@ -6,7 +6,7 @@ import com.earthgps.geo.MercatorProjection;
 import com.earthgps.http.GeoCacheManager;
 import com.earthgps.http.GeoHttpClient;
 import com.earthgps.http.NominatimGeocoder;
-import com.earthgps.http.OpenMeteoClient;
+import com.earthgps.http.WeatherClient;
 import com.earthgps.i18n.ModMessages;
 import com.earthgps.util.ServerMc;
 import com.google.gson.Gson;
@@ -57,7 +57,7 @@ public final class RealWorldSyncService {
     private final GeoHttpClient httpClient;
     private final WorldGeoConfig worldConfig;
     private final NominatimGeocoder geocoder;
-    private final OpenMeteoClient meteo;
+    private final WeatherClient weather;
     private final ModMessages messages;
     private final AtomicInteger fetchSeq = new AtomicInteger(0);
 
@@ -89,7 +89,7 @@ public final class RealWorldSyncService {
         this.httpClient = httpClient;
         this.worldConfig = worldConfig;
         this.geocoder = geocoder;
-        this.meteo = new OpenMeteoClient(httpClient);
+        this.weather = new WeatherClient(httpClient);
         this.messages = messages;
     }
 
@@ -191,8 +191,8 @@ public final class RealWorldSyncService {
         String city = !sourceCity.isBlank()
                 ? sourceCity
                 : String.format(Locale.US, "%.2f, %.2f", sourceLat, sourceLon);
-        String utc = OpenMeteoClient.formatUtcOffset(utcOffsetSeconds);
-        String clock = OpenMeteoClient.formatLocalClock(Instant.now().getEpochSecond(), utcOffsetSeconds);
+        String utc = WeatherClient.formatUtcOffset(utcOffsetSeconds);
+        String clock = WeatherClient.formatLocalClock(Instant.now().getEpochSecond(), utcOffsetSeconds);
         StringBuilder sb = new StringBuilder();
         sb.append(city).append(" · ").append(utc).append(" · ").append(clock);
         if (Double.isFinite(temperatureC)) {
@@ -265,7 +265,7 @@ public final class RealWorldSyncService {
         fetching = true;
 
         httpClient.runAsync(() -> {
-            OpenMeteoClient.Snapshot snap = meteo.fetch(lat, lon);
+            WeatherClient.Snapshot snap = weather.fetch(lat, lon);
             String city = null;
             if (needCity) {
                 try {
@@ -314,7 +314,7 @@ public final class RealWorldSyncService {
         overworld.getGameRules().set(GameRules.ADVANCE_TIME, false, server);
         long localSec = Math.floorMod(Instant.now().getEpochSecond() + utcOffsetSeconds, 86_400L);
         double localMin = localSec / 60.0;
-        int ticks = OpenMeteoClient.realTimeToMinecraftTicks(localMin, sunriseMin, sunsetMin);
+        int ticks = WeatherClient.realTimeToMinecraftTicks(localMin, sunriseMin, sunsetMin);
         long current = ServerMc.dayTime(overworld);
         long dayBase = current - Math.floorMod(current, 24_000L);
         ServerMc.setDayTime(overworld, dayBase + ticks);

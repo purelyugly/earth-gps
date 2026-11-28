@@ -1,0 +1,16 @@
+{
+  "dataset": "timezone-boundary-builder (timezones-now)",
+  "repository": "https://github.com/evansiroky/timezone-boundary-builder",
+  "release": "2026f",
+  "url": "https://github.com/evansiroky/timezone-boundary-builder/releases/download/2026f/timezones-now.geojson.zip",
+  "upstream_zip_sha256": "11f54e0db8493766dbf5e7c328930645232edf1005b3bd9cba5d159b7d125689",
+  "output_file": "common/src/main/resources/assets/earthgps/timezone_polygons.json",
+  "output_sha256": "475162730585147bf936eec541306ccfc82d42d97c8faac072808f9482833e35",
+  "timezone_count": 62,
+  "polygon_count": 664,
+  "hole_count": 30,
+  "rdp_epsilon_centideg": 5.0,
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "OpenStreetMap contributors via evansiroky/timezone-boundary-builder"
+}

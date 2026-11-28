@@ -16,6 +16,14 @@ The light and dark palettes, latitude-based land shading, subdued geographic gri
 
 Natural Earth data is public domain: https://www.naturalearthdata.com/about/terms-of-use/.
 
+## Offline time zone boundaries
+
+`common/src/main/resources/assets/earthgps/timezone_polygons.json` is generated from the `timezones-now` GeoJSON release of [timezone-boundary-builder](https://github.com/evansiroky/timezone-boundary-builder) (OpenStreetMap contributors, ODbL-1.0). Regenerate and record upstream/output checksums in `timezone-boundaries.json` with:
+
+```powershell
+python tools/assets/build_timezone_polygons.py
+```
+
 ## Gameplay catalogs
 
 `catalog-manifest.json` records the current gameplay catalog hashes, entry counts, and structural checks. Individual coordinates, article references, and translations have not all been independently verified. Wikipedia text and images retrieved at runtime have their own terms.

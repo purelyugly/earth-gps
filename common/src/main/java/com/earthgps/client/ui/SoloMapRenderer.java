@@ -5,7 +5,7 @@ import com.earthgps.client.ClientShopState;
 import com.earthgps.client.MpClientState;
 import com.earthgps.geo.DistanceCalculator;
 import com.earthgps.geo.OfflineCountryLocator;
-import com.earthgps.http.OpenMeteoClient;
+import com.earthgps.http.WeatherClient;
 import com.earthgps.net.MpPayloads.LivePin;
 import com.earthgps.net.MpPayloads.MapPing;
 import com.earthgps.net.MpPayloads.PlayerStanding;
@@ -195,7 +195,7 @@ final class SoloMapRenderer {
         double x2Raw = camera.mapX(centerLon + halfBandDeg, mapX, mapW);
         if (x2Raw < x1Raw) x2Raw += worldPx;
 
-        String label = OpenMeteoClient.formatUtcOffset(utcOffsetSeconds);
+        String label = WeatherClient.formatUtcOffset(utcOffsetSeconds);
         int pillW = font.width(label) + 10;
 
         for (int shift : shifts) {

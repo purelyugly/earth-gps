@@ -2,8 +2,9 @@ package com.earthgps.solo;
 
 import com.earthgps.i18n.LangBundle;
 import com.earthgps.geo.ClimateAtmosphere;
+import com.earthgps.geo.OfflineTimezoneLocator;
 import com.earthgps.http.GeoHttpClient;
-import com.earthgps.http.OpenMeteoClient;
+import com.earthgps.http.WeatherClient;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
@@ -54,8 +55,8 @@ final class SoloShopIntel {
 
     static RoundIntel prepare(
             GeoHttpClient httpClient,
-            OpenMeteoClient meteoClient,
-            OpenMeteoClient.Snapshot existingMeteo,
+            WeatherClient weatherClient,
+            WeatherClient.Snapshot existingWeather,
             double lat,
             double lon,
             String countryCode,
@@ -65,9 +66,9 @@ final class SoloShopIntel {
             String countryRu,
             boolean forceWinter
     ) {
-        OpenMeteoClient.Snapshot meteo = existingMeteo;
-        if (meteo == null && meteoClient != null) {
-            meteo = meteoClient.fetch(lat, lon);
+        WeatherClient.Snapshot meteo = existingWeather;
+        if (meteo == null && weatherClient != null) {
+            meteo = weatherClient.fetch(lat, lon);
         }
 
         double elevD = meteo != null ? meteo.elevationMeters() : Double.NaN;
@@ -84,7 +85,7 @@ final class SoloShopIntel {
 
         int utcOffset = meteo != null
                 ? meteo.utcOffsetSeconds()
-                : (int) Math.round(lon / 15.0) * 3600;
+                : OfflineTimezoneLocator.resolve(lat, lon, java.time.Instant.now()).utcOffsetSeconds();
         double tzCenterLon = wrapLon((utcOffset / 3600.0) * 15.0);
 
         boolean lht = RegionRoadIntel.isLeftHandTraffic(countryCode);

@@ -21,6 +21,7 @@ import java.util.concurrent.TimeoutException;
 
 public final class GeoHttpClient implements AutoCloseable {
     private static final RequestGate ROUTING_GATE = new RequestGate(Duration.ofMillis(1100));
+    private static final RequestGate WEATHER_GATE = new RequestGate(Duration.ofMillis(250));
     private final ExternalServiceConfig services;
     public static final String USER_AGENT = "EarthGPS (+https://github.com/purelyugly/earth-gps)";
 
@@ -81,12 +82,24 @@ public final class GeoHttpClient implements AutoCloseable {
 
     public HttpResponse<String> get(String url, Duration timeout, String acceptLanguage)
             throws IOException, InterruptedException {
-        return client.send(buildRequest(url, timeout, acceptLanguage), HttpResponse.BodyHandlers.ofString());
+        return client.send(buildRequest(url, timeout, acceptLanguage, null), HttpResponse.BodyHandlers.ofString());
+    }
+
+    public HttpResponse<String> getWeather(String url, Duration timeout, String ifModifiedSince)
+            throws IOException, InterruptedException {
+        WEATHER_GATE.awaitTurn();
+        HttpResponse<String> response = client.send(
+                buildRequest(url, timeout, null, ifModifiedSince),
+                HttpResponse.BodyHandlers.ofString());
+        if (response.statusCode() == 429 || response.statusCode() == 503) {
+            WEATHER_GATE.defer(retryDelay(response));
+        }
+        return response;
     }
 
     public HttpResponse<String> getNominatim(String url, Duration timeout, String acceptLanguage)
             throws IOException, InterruptedException {
-        HttpRequest request = buildRequest(url, timeout, acceptLanguage);
+        HttpRequest request = buildRequest(url, timeout, acceptLanguage, null);
         Future<HttpResponse<String>> future = nominatimExecutor.submit(() -> {
             NOMINATIM_GATE.awaitTurn();
             try {
@@ -142,7 +155,7 @@ public final class GeoHttpClient implements AutoCloseable {
         return (msg != null && !msg.isBlank()) ? msg : t.getClass().getSimpleName();
     }
 
-    private HttpRequest buildRequest(String url, Duration timeout, String acceptLanguage) {
+    private HttpRequest buildRequest(String url, Duration timeout, String acceptLanguage, String ifModifiedSince) {
         HttpRequest.Builder builder = HttpRequest.newBuilder()
                 .uri(URI.create(url))
                 .header("User-Agent", USER_AGENT)
@@ -152,6 +165,9 @@ public final class GeoHttpClient implements AutoCloseable {
 
         if (acceptLanguage != null && !acceptLanguage.isBlank()) {
             builder.header("Accept-Language", acceptLanguage);
+        }
+        if (ifModifiedSince != null && !ifModifiedSince.isBlank()) {
+            builder.header("If-Modified-Since", ifModifiedSince);
         }
         return builder.build();
     }
