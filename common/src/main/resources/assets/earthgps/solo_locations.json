@@ -1,0 +1,4130 @@
+[
+  {
+    "id": "london",
+    "cc": "GB",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "radiusKm": 4.2,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "manchester",
+    "cc": "GB",
+    "lat": 53.4808,
+    "lon": -2.2426,
+    "radiusKm": 2.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "edinburgh",
+    "cc": "GB",
+    "lat": 55.9533,
+    "lon": -3.1883,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "liverpool",
+    "cc": "GB",
+    "lat": 53.4084,
+    "lon": -2.9916,
+    "radiusKm": 2.2,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "birmingham",
+    "cc": "GB",
+    "lat": 52.4862,
+    "lon": -1.8904,
+    "radiusKm": 2.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "bristol",
+    "cc": "GB",
+    "lat": 51.4545,
+    "lon": -2.5879,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "glasgow",
+    "cc": "GB",
+    "lat": 55.8642,
+    "lon": -4.2518,
+    "radiusKm": 2.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "york",
+    "cc": "GB",
+    "lat": 53.9591,
+    "lon": -1.0815,
+    "radiusKm": 1.3,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "dublin",
+    "cc": "IE",
+    "lat": 53.3498,
+    "lon": -6.2603,
+    "radiusKm": 2.4,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "galway",
+    "cc": "IE",
+    "lat": 53.2707,
+    "lon": -9.0568,
+    "radiusKm": 1.2,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "paris",
+    "cc": "FR",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "radiusKm": 3.8,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "lyon",
+    "cc": "FR",
+    "lat": 45.764,
+    "lon": 4.8357,
+    "radiusKm": 2.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "marseille",
+    "cc": "FR",
+    "lat": 43.2965,
+    "lon": 5.3698,
+    "radiusKm": 2.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "nice",
+    "cc": "FR",
+    "lat": 43.7102,
+    "lon": 7.262,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "bordeaux",
+    "cc": "FR",
+    "lat": 44.8378,
+    "lon": -0.5792,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "strasbourg",
+    "cc": "FR",
+    "lat": 48.5734,
+    "lon": 7.7521,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "toulouse",
+    "cc": "FR",
+    "lat": 43.6047,
+    "lon": 1.4442,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "lille",
+    "cc": "FR",
+    "lat": 50.6292,
+    "lon": 3.0573,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "nantes",
+    "cc": "FR",
+    "lat": 47.2184,
+    "lon": -1.5536,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "madrid",
+    "cc": "ES",
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "radiusKm": 3.6,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "barcelona",
+    "cc": "ES",
+    "lat": 41.3851,
+    "lon": 2.1734,
+    "radiusKm": 3.2,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "valencia",
+    "cc": "ES",
+    "lat": 39.4699,
+    "lon": -0.3763,
+    "radiusKm": 2.2,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "seville",
+    "cc": "ES",
+    "lat": 37.3891,
+    "lon": -5.9845,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "bilbao",
+    "cc": "ES",
+    "lat": 43.263,
+    "lon": -2.935,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "malaga",
+    "cc": "ES",
+    "lat": 36.7213,
+    "lon": -4.4214,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "granada",
+    "cc": "ES",
+    "lat": 37.1773,
+    "lon": -3.5986,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "lisbon",
+    "cc": "PT",
+    "lat": 38.7223,
+    "lon": -9.1393,
+    "radiusKm": 2.4,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "porto",
+    "cc": "PT",
+    "lat": 41.1579,
+    "lon": -8.6291,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "faro",
+    "cc": "PT",
+    "lat": 37.0194,
+    "lon": -7.9304,
+    "radiusKm": 1.1,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "rome",
+    "cc": "IT",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "radiusKm": 3.5,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "milan",
+    "cc": "IT",
+    "lat": 45.4642,
+    "lon": 9.19,
+    "radiusKm": 3.0,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "florence",
+    "cc": "IT",
+    "lat": 43.7696,
+    "lon": 11.2558,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "naples",
+    "cc": "IT",
+    "lat": 40.8518,
+    "lon": 14.2681,
+    "radiusKm": 2.2,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "bologna",
+    "cc": "IT",
+    "lat": 44.4949,
+    "lon": 11.3426,
+    "radiusKm": 1.7,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "turin",
+    "cc": "IT",
+    "lat": 45.0703,
+    "lon": 7.6869,
+    "radiusKm": 2.1,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "palermo",
+    "cc": "IT",
+    "lat": 38.1157,
+    "lon": 13.3615,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "verona",
+    "cc": "IT",
+    "lat": 45.4384,
+    "lon": 10.9916,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "berlin",
+    "cc": "DE",
+    "lat": 52.52,
+    "lon": 13.405,
+    "radiusKm": 4.0,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "munich",
+    "cc": "DE",
+    "lat": 48.1351,
+    "lon": 11.582,
+    "radiusKm": 3.0,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "hamburg",
+    "cc": "DE",
+    "lat": 53.5511,
+    "lon": 9.9937,
+    "radiusKm": 3.0,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "cologne",
+    "cc": "DE",
+    "lat": 50.9375,
+    "lon": 6.9603,
+    "radiusKm": 2.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "frankfurt",
+    "cc": "DE",
+    "lat": 50.1109,
+    "lon": 8.6821,
+    "radiusKm": 2.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "stuttgart",
+    "cc": "DE",
+    "lat": 48.7758,
+    "lon": 9.1829,
+    "radiusKm": 2.1,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "dresden",
+    "cc": "DE",
+    "lat": 51.0504,
+    "lon": 13.7373,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "leipzig",
+    "cc": "DE",
+    "lat": 51.3397,
+    "lon": 12.3731,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "nuremberg",
+    "cc": "DE",
+    "lat": 49.4521,
+    "lon": 11.0767,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "amsterdam",
+    "cc": "NL",
+    "lat": 52.3676,
+    "lon": 4.9041,
+    "radiusKm": 2.4,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "rotterdam",
+    "cc": "NL",
+    "lat": 51.9244,
+    "lon": 4.4777,
+    "radiusKm": 2.1,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "utrecht",
+    "cc": "NL",
+    "lat": 52.0907,
+    "lon": 5.1214,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "eindhoven",
+    "cc": "NL",
+    "lat": 51.4416,
+    "lon": 5.4697,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "brussels",
+    "cc": "BE",
+    "lat": 50.8503,
+    "lon": 4.3517,
+    "radiusKm": 2.5,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "antwerp",
+    "cc": "BE",
+    "lat": 51.2194,
+    "lon": 4.4025,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "ghent",
+    "cc": "BE",
+    "lat": 51.0543,
+    "lon": 3.7174,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "zurich",
+    "cc": "CH",
+    "lat": 47.3769,
+    "lon": 8.5417,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "geneva",
+    "cc": "CH",
+    "lat": 46.2044,
+    "lon": 6.1432,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "bern",
+    "cc": "CH",
+    "lat": 46.948,
+    "lon": 7.4474,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "basel",
+    "cc": "CH",
+    "lat": 47.5596,
+    "lon": 7.5886,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "vienna",
+    "cc": "AT",
+    "lat": 48.2082,
+    "lon": 16.3738,
+    "radiusKm": 3.2,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "graz",
+    "cc": "AT",
+    "lat": 47.0707,
+    "lon": 15.4395,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "salzburg",
+    "cc": "AT",
+    "lat": 47.8095,
+    "lon": 13.055,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "innsbruck",
+    "cc": "AT",
+    "lat": 47.2692,
+    "lon": 11.4041,
+    "radiusKm": 1.3,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "warsaw",
+    "cc": "PL",
+    "lat": 52.2297,
+    "lon": 21.0122,
+    "radiusKm": 3.2,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "krakow",
+    "cc": "PL",
+    "lat": 50.0647,
+    "lon": 19.945,
+    "radiusKm": 2.2,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "gdansk",
+    "cc": "PL",
+    "lat": 54.352,
+    "lon": 18.6466,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "wroclaw",
+    "cc": "PL",
+    "lat": 51.1079,
+    "lon": 17.0385,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "poznan",
+    "cc": "PL",
+    "lat": 52.4064,
+    "lon": 16.9252,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "prague",
+    "cc": "CZ",
+    "lat": 50.0755,
+    "lon": 14.4378,
+    "radiusKm": 2.8,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "brno",
+    "cc": "CZ",
+    "lat": 49.1951,
+    "lon": 16.6068,
+    "radiusKm": 1.7,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "ostrava",
+    "cc": "CZ",
+    "lat": 49.8209,
+    "lon": 18.2625,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "bratislava",
+    "cc": "SK",
+    "lat": 48.1486,
+    "lon": 17.1077,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "kosice",
+    "cc": "SK",
+    "lat": 48.7164,
+    "lon": 21.2611,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "budapest",
+    "cc": "HU",
+    "lat": 47.4979,
+    "lon": 19.0402,
+    "radiusKm": 3.0,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "debrecen",
+    "cc": "HU",
+    "lat": 47.5316,
+    "lon": 21.6273,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "bucharest",
+    "cc": "RO",
+    "lat": 44.4268,
+    "lon": 26.1025,
+    "radiusKm": 2.8,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "cluj_napoca",
+    "cc": "RO",
+    "lat": 46.7712,
+    "lon": 23.6236,
+    "radiusKm": 1.7,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "brasov",
+    "cc": "RO",
+    "lat": 45.6427,
+    "lon": 25.5887,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "sofia",
+    "cc": "BG",
+    "lat": 42.6977,
+    "lon": 23.3219,
+    "radiusKm": 2.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "plovdiv",
+    "cc": "BG",
+    "lat": 42.1354,
+    "lon": 24.7453,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "varna",
+    "cc": "BG",
+    "lat": 43.2141,
+    "lon": 27.9147,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "athens",
+    "cc": "GR",
+    "lat": 37.9838,
+    "lon": 23.7275,
+    "radiusKm": 3.0,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "thessaloniki",
+    "cc": "GR",
+    "lat": 40.6401,
+    "lon": 22.9444,
+    "radiusKm": 1.9,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "heraklion",
+    "cc": "GR",
+    "lat": 35.3387,
+    "lon": 25.1442,
+    "radiusKm": 1.3,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "stockholm",
+    "cc": "SE",
+    "lat": 59.3293,
+    "lon": 18.0686,
+    "radiusKm": 2.6,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "gothenburg",
+    "cc": "SE",
+    "lat": 57.7089,
+    "lon": 11.9746,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "malmo",
+    "cc": "SE",
+    "lat": 55.605,
+    "lon": 13.0038,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "uppsala",
+    "cc": "SE",
+    "lat": 59.8586,
+    "lon": 17.6389,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "oslo",
+    "cc": "NO",
+    "lat": 59.9139,
+    "lon": 10.7522,
+    "radiusKm": 2.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "bergen",
+    "cc": "NO",
+    "lat": 60.3913,
+    "lon": 5.3221,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "trondheim",
+    "cc": "NO",
+    "lat": 63.4305,
+    "lon": 10.3951,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "tromso",
+    "cc": "NO",
+    "lat": 69.6492,
+    "lon": 18.9553,
+    "radiusKm": 1.1,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "helsinki",
+    "cc": "FI",
+    "lat": 60.1699,
+    "lon": 24.9384,
+    "radiusKm": 2.3,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "tampere",
+    "cc": "FI",
+    "lat": 61.4978,
+    "lon": 23.761,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "turku",
+    "cc": "FI",
+    "lat": 60.4518,
+    "lon": 22.2666,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "copenhagen",
+    "cc": "DK",
+    "lat": 55.6761,
+    "lon": 12.5683,
+    "radiusKm": 2.4,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "aarhus",
+    "cc": "DK",
+    "lat": 56.1629,
+    "lon": 10.2039,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "odense",
+    "cc": "DK",
+    "lat": 55.4038,
+    "lon": 10.4024,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "reykjavik",
+    "cc": "IS",
+    "lat": 64.1466,
+    "lon": -21.9426,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "zagreb",
+    "cc": "HR",
+    "lat": 45.815,
+    "lon": 15.9819,
+    "radiusKm": 2.1,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "split",
+    "cc": "HR",
+    "lat": 43.5081,
+    "lon": 16.4402,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "belgrade",
+    "cc": "RS",
+    "lat": 44.7866,
+    "lon": 20.4489,
+    "radiusKm": 2.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "novi_sad",
+    "cc": "RS",
+    "lat": 45.2671,
+    "lon": 19.8335,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "ljubljana",
+    "cc": "SI",
+    "lat": 46.0569,
+    "lon": 14.5058,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "tallinn",
+    "cc": "EE",
+    "lat": 59.437,
+    "lon": 24.7536,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "tartu",
+    "cc": "EE",
+    "lat": 58.378,
+    "lon": 26.729,
+    "radiusKm": 1.3,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "riga",
+    "cc": "LV",
+    "lat": 56.9496,
+    "lon": 24.1052,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "vilnius",
+    "cc": "LT",
+    "lat": 54.6872,
+    "lon": 25.2797,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "kaunas",
+    "cc": "LT",
+    "lat": 54.8985,
+    "lon": 23.9036,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "moscow",
+    "cc": "RU",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "radiusKm": 4.5,
+    "pools": [
+      "CIS",
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "saint_petersburg",
+    "cc": "RU",
+    "lat": 59.9343,
+    "lon": 30.3351,
+    "radiusKm": 3.8,
+    "pools": [
+      "CIS",
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "kazan",
+    "cc": "RU",
+    "lat": 55.7961,
+    "lon": 49.1064,
+    "radiusKm": 2.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "novosibirsk",
+    "cc": "RU",
+    "lat": 55.0084,
+    "lon": 82.9357,
+    "radiusKm": 2.8,
+    "pools": [
+      "CIS",
+      "ASIA"
+    ]
+  },
+  {
+    "id": "yekaterinburg",
+    "cc": "RU",
+    "lat": 56.8389,
+    "lon": 60.6057,
+    "radiusKm": 2.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "nizhny_novgorod",
+    "cc": "RU",
+    "lat": 56.3269,
+    "lon": 44.0059,
+    "radiusKm": 2.5,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "samara",
+    "cc": "RU",
+    "lat": 53.1959,
+    "lon": 50.1002,
+    "radiusKm": 2.4,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "omsk",
+    "cc": "RU",
+    "lat": 54.9885,
+    "lon": 73.3242,
+    "radiusKm": 2.3,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "rostov_on_don",
+    "cc": "RU",
+    "lat": 47.2357,
+    "lon": 39.7015,
+    "radiusKm": 2.3,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "ufa",
+    "cc": "RU",
+    "lat": 54.7388,
+    "lon": 55.9721,
+    "radiusKm": 2.2,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "krasnoyarsk",
+    "cc": "RU",
+    "lat": 56.0153,
+    "lon": 92.8932,
+    "radiusKm": 2.3,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "voronezh",
+    "cc": "RU",
+    "lat": 51.6755,
+    "lon": 39.2089,
+    "radiusKm": 2.2,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "perm",
+    "cc": "RU",
+    "lat": 58.0105,
+    "lon": 56.2502,
+    "radiusKm": 2.2,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "volgograd",
+    "cc": "RU",
+    "lat": 48.708,
+    "lon": 44.5133,
+    "radiusKm": 2.2,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "krasnodar",
+    "cc": "RU",
+    "lat": 45.0355,
+    "lon": 38.9753,
+    "radiusKm": 2.3,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "sochi",
+    "cc": "RU",
+    "lat": 43.5855,
+    "lon": 39.7231,
+    "radiusKm": 1.8,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "kaliningrad",
+    "cc": "RU",
+    "lat": 54.7104,
+    "lon": 20.4522,
+    "radiusKm": 1.9,
+    "pools": [
+      "CIS",
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "vladivostok",
+    "cc": "RU",
+    "lat": 43.1155,
+    "lon": 131.8855,
+    "radiusKm": 2.0,
+    "pools": [
+      "CIS",
+      "ASIA"
+    ]
+  },
+  {
+    "id": "irkutsk",
+    "cc": "RU",
+    "lat": 52.2864,
+    "lon": 104.2807,
+    "radiusKm": 1.9,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "yaroslavl",
+    "cc": "RU",
+    "lat": 57.6261,
+    "lon": 39.8845,
+    "radiusKm": 1.8,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "tomsk",
+    "cc": "RU",
+    "lat": 56.4846,
+    "lon": 84.9482,
+    "radiusKm": 1.7,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "tyumen",
+    "cc": "RU",
+    "lat": 57.1522,
+    "lon": 65.5272,
+    "radiusKm": 1.9,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "vladikavkaz",
+    "cc": "RU",
+    "lat": 43.0212,
+    "lon": 44.6819,
+    "radiusKm": 1.5,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "murmansk",
+    "cc": "RU",
+    "lat": 68.9585,
+    "lon": 33.0827,
+    "radiusKm": 1.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "khabarovsk",
+    "cc": "RU",
+    "lat": 48.4802,
+    "lon": 135.0719,
+    "radiusKm": 1.9,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "minsk",
+    "cc": "BY",
+    "lat": 53.9006,
+    "lon": 27.559,
+    "radiusKm": 2.8,
+    "pools": [
+      "CIS",
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "brest",
+    "cc": "BY",
+    "lat": 52.0976,
+    "lon": 23.7341,
+    "radiusKm": 1.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "grodno",
+    "cc": "BY",
+    "lat": 53.6694,
+    "lon": 23.8131,
+    "radiusKm": 1.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "gomel",
+    "cc": "BY",
+    "lat": 52.4345,
+    "lon": 30.9754,
+    "radiusKm": 1.8,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "vitebsk",
+    "cc": "BY",
+    "lat": 55.1848,
+    "lon": 30.2016,
+    "radiusKm": 1.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "almaty",
+    "cc": "KZ",
+    "lat": 43.222,
+    "lon": 76.8512,
+    "radiusKm": 2.8,
+    "pools": [
+      "CIS",
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "astana",
+    "cc": "KZ",
+    "lat": 51.1694,
+    "lon": 71.4491,
+    "radiusKm": 2.4,
+    "pools": [
+      "CIS",
+      "ASIA"
+    ]
+  },
+  {
+    "id": "shymkent",
+    "cc": "KZ",
+    "lat": 42.3417,
+    "lon": 69.5901,
+    "radiusKm": 2.0,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "karaganda",
+    "cc": "KZ",
+    "lat": 49.8047,
+    "lon": 73.1094,
+    "radiusKm": 1.7,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "aktobe",
+    "cc": "KZ",
+    "lat": 50.2839,
+    "lon": 57.167,
+    "radiusKm": 1.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "aktau",
+    "cc": "KZ",
+    "lat": 43.6508,
+    "lon": 51.1601,
+    "radiusKm": 1.5,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "tashkent",
+    "cc": "UZ",
+    "lat": 41.2995,
+    "lon": 69.2401,
+    "radiusKm": 3.0,
+    "pools": [
+      "CIS",
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "samarkand",
+    "cc": "UZ",
+    "lat": 39.6542,
+    "lon": 66.9597,
+    "radiusKm": 1.9,
+    "pools": [
+      "CIS",
+      "ASIA"
+    ]
+  },
+  {
+    "id": "bukhara",
+    "cc": "UZ",
+    "lat": 39.7747,
+    "lon": 64.4286,
+    "radiusKm": 1.5,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "namangan",
+    "cc": "UZ",
+    "lat": 40.9983,
+    "lon": 71.6726,
+    "radiusKm": 1.7,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "fergana",
+    "cc": "UZ",
+    "lat": 40.3864,
+    "lon": 71.7864,
+    "radiusKm": 1.5,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "bishkek",
+    "cc": "KG",
+    "lat": 42.8746,
+    "lon": 74.5698,
+    "radiusKm": 2.2,
+    "pools": [
+      "CIS",
+      "ASIA"
+    ]
+  },
+  {
+    "id": "osh",
+    "cc": "KG",
+    "lat": 40.5283,
+    "lon": 72.7985,
+    "radiusKm": 1.5,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "dushanbe",
+    "cc": "TJ",
+    "lat": 38.5598,
+    "lon": 68.787,
+    "radiusKm": 2.0,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "khujand",
+    "cc": "TJ",
+    "lat": 40.2826,
+    "lon": 69.6222,
+    "radiusKm": 1.4,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "baku",
+    "cc": "AZ",
+    "lat": 40.4093,
+    "lon": 49.8671,
+    "radiusKm": 2.7,
+    "pools": [
+      "CIS",
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "ganja",
+    "cc": "AZ",
+    "lat": 40.6828,
+    "lon": 46.3606,
+    "radiusKm": 1.5,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "yerevan",
+    "cc": "AM",
+    "lat": 40.1792,
+    "lon": 44.4991,
+    "radiusKm": 2.2,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "gyumri",
+    "cc": "AM",
+    "lat": 40.7894,
+    "lon": 43.8475,
+    "radiusKm": 1.4,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "tbilisi",
+    "cc": "GE",
+    "lat": 41.7151,
+    "lon": 44.8271,
+    "radiusKm": 2.3,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "batumi",
+    "cc": "GE",
+    "lat": 41.6168,
+    "lon": 41.6367,
+    "radiusKm": 1.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "kutaisi",
+    "cc": "GE",
+    "lat": 42.2679,
+    "lon": 42.6946,
+    "radiusKm": 1.4,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "chisinau",
+    "cc": "MD",
+    "lat": 47.0105,
+    "lon": 28.8638,
+    "radiusKm": 1.9,
+    "pools": [
+      "CIS",
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "kyiv",
+    "cc": "UA",
+    "lat": 50.4501,
+    "lon": 30.5234,
+    "radiusKm": 3.2,
+    "pools": [
+      "CIS",
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "lviv",
+    "cc": "UA",
+    "lat": 49.8397,
+    "lon": 24.0297,
+    "radiusKm": 2.0,
+    "pools": [
+      "CIS",
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "odesa",
+    "cc": "UA",
+    "lat": 46.4825,
+    "lon": 30.7233,
+    "radiusKm": 2.2,
+    "pools": [
+      "CIS",
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "kharkiv",
+    "cc": "UA",
+    "lat": 49.9935,
+    "lon": 36.2304,
+    "radiusKm": 2.4,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "dnipro",
+    "cc": "UA",
+    "lat": 48.4647,
+    "lon": 35.0462,
+    "radiusKm": 2.2,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "tokyo",
+    "cc": "JP",
+    "lat": 35.6762,
+    "lon": 139.6503,
+    "radiusKm": 4.5,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "osaka",
+    "cc": "JP",
+    "lat": 34.6937,
+    "lon": 135.5023,
+    "radiusKm": 3.2,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "kyoto",
+    "cc": "JP",
+    "lat": 35.0116,
+    "lon": 135.7681,
+    "radiusKm": 2.4,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "yokohama",
+    "cc": "JP",
+    "lat": 35.4437,
+    "lon": 139.638,
+    "radiusKm": 2.6,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "sapporo",
+    "cc": "JP",
+    "lat": 43.0618,
+    "lon": 141.3545,
+    "radiusKm": 2.4,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "fukuoka",
+    "cc": "JP",
+    "lat": 33.5904,
+    "lon": 130.4017,
+    "radiusKm": 2.2,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "sendai",
+    "cc": "JP",
+    "lat": 38.2682,
+    "lon": 140.8694,
+    "radiusKm": 1.9,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "hiroshima",
+    "cc": "JP",
+    "lat": 34.3853,
+    "lon": 132.4553,
+    "radiusKm": 2.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "naha",
+    "cc": "JP",
+    "lat": 26.2124,
+    "lon": 127.6809,
+    "radiusKm": 1.5,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "seoul",
+    "cc": "KR",
+    "lat": 37.5665,
+    "lon": 126.978,
+    "radiusKm": 3.8,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "busan",
+    "cc": "KR",
+    "lat": 35.1796,
+    "lon": 129.0756,
+    "radiusKm": 2.8,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "incheon",
+    "cc": "KR",
+    "lat": 37.4563,
+    "lon": 126.7052,
+    "radiusKm": 2.4,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "daegu",
+    "cc": "KR",
+    "lat": 35.8714,
+    "lon": 128.6014,
+    "radiusKm": 2.1,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "daejeon",
+    "cc": "KR",
+    "lat": 36.3504,
+    "lon": 127.3845,
+    "radiusKm": 1.9,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "taipei",
+    "cc": "TW",
+    "lat": 25.033,
+    "lon": 121.5654,
+    "radiusKm": 2.8,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "kaohsiung",
+    "cc": "TW",
+    "lat": 22.6273,
+    "lon": 120.3014,
+    "radiusKm": 2.3,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "taichung",
+    "cc": "TW",
+    "lat": 24.1477,
+    "lon": 120.6736,
+    "radiusKm": 2.1,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "tainan",
+    "cc": "TW",
+    "lat": 22.9999,
+    "lon": 120.2269,
+    "radiusKm": 1.8,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "singapore",
+    "cc": "SG",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "radiusKm": 3.2,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "bangkok",
+    "cc": "TH",
+    "lat": 13.7563,
+    "lon": 100.5018,
+    "radiusKm": 3.8,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "chiang_mai",
+    "cc": "TH",
+    "lat": 18.7883,
+    "lon": 98.9853,
+    "radiusKm": 1.9,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "phuket",
+    "cc": "TH",
+    "lat": 7.8804,
+    "lon": 98.3923,
+    "radiusKm": 1.4,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "pattaya",
+    "cc": "TH",
+    "lat": 12.9236,
+    "lon": 100.8825,
+    "radiusKm": 1.5,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "hanoi",
+    "cc": "VN",
+    "lat": 21.0285,
+    "lon": 105.8542,
+    "radiusKm": 2.8,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "ho_chi_minh",
+    "cc": "VN",
+    "lat": 10.8231,
+    "lon": 106.6297,
+    "radiusKm": 3.4,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "da_nang",
+    "cc": "VN",
+    "lat": 16.0544,
+    "lon": 108.2022,
+    "radiusKm": 1.8,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "kuala_lumpur",
+    "cc": "MY",
+    "lat": 3.139,
+    "lon": 101.6869,
+    "radiusKm": 3.0,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "penang",
+    "cc": "MY",
+    "lat": 5.4141,
+    "lon": 100.3288,
+    "radiusKm": 1.5,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "johor_bahru",
+    "cc": "MY",
+    "lat": 1.4927,
+    "lon": 103.7414,
+    "radiusKm": 1.8,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "jakarta",
+    "cc": "ID",
+    "lat": -6.2088,
+    "lon": 106.8456,
+    "radiusKm": 3.8,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "surabaya",
+    "cc": "ID",
+    "lat": -7.2575,
+    "lon": 112.7521,
+    "radiusKm": 2.5,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "bandung",
+    "cc": "ID",
+    "lat": -6.9175,
+    "lon": 107.6191,
+    "radiusKm": 2.3,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "yogyakarta",
+    "cc": "ID",
+    "lat": -7.7956,
+    "lon": 110.3695,
+    "radiusKm": 1.8,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "denpasar",
+    "cc": "ID",
+    "lat": -8.6705,
+    "lon": 115.2126,
+    "radiusKm": 1.6,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "manila",
+    "cc": "PH",
+    "lat": 14.5995,
+    "lon": 120.9842,
+    "radiusKm": 3.2,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "cebu",
+    "cc": "PH",
+    "lat": 10.3157,
+    "lon": 123.8854,
+    "radiusKm": 1.9,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "davao",
+    "cc": "PH",
+    "lat": 7.1907,
+    "lon": 125.4553,
+    "radiusKm": 1.9,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "beijing",
+    "cc": "CN",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "radiusKm": 4.2,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "shanghai",
+    "cc": "CN",
+    "lat": 31.2304,
+    "lon": 121.4737,
+    "radiusKm": 4.2,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "guangzhou",
+    "cc": "CN",
+    "lat": 23.1291,
+    "lon": 113.2644,
+    "radiusKm": 3.4,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "shenzhen",
+    "cc": "CN",
+    "lat": 22.5431,
+    "lon": 114.0579,
+    "radiusKm": 3.4,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "chengdu",
+    "cc": "CN",
+    "lat": 30.5728,
+    "lon": 104.0668,
+    "radiusKm": 3.2,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "hong_kong",
+    "cc": "CN",
+    "lat": 22.3193,
+    "lon": 114.1694,
+    "radiusKm": 2.8,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "xian",
+    "cc": "CN",
+    "lat": 34.3416,
+    "lon": 108.9398,
+    "radiusKm": 2.8,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "hangzhou",
+    "cc": "CN",
+    "lat": 30.2741,
+    "lon": 120.1551,
+    "radiusKm": 2.8,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "chongqing",
+    "cc": "CN",
+    "lat": 29.563,
+    "lon": 106.5516,
+    "radiusKm": 3.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "mumbai",
+    "cc": "IN",
+    "lat": 19.076,
+    "lon": 72.8777,
+    "radiusKm": 3.6,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "new_delhi",
+    "cc": "IN",
+    "lat": 28.6139,
+    "lon": 77.209,
+    "radiusKm": 3.6,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "bengaluru",
+    "cc": "IN",
+    "lat": 12.9716,
+    "lon": 77.5946,
+    "radiusKm": 3.0,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "jaipur",
+    "cc": "IN",
+    "lat": 26.9124,
+    "lon": 75.7873,
+    "radiusKm": 2.2,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "kolkata",
+    "cc": "IN",
+    "lat": 22.5726,
+    "lon": 88.3639,
+    "radiusKm": 3.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "hyderabad",
+    "cc": "IN",
+    "lat": 17.385,
+    "lon": 78.4867,
+    "radiusKm": 2.8,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "chennai",
+    "cc": "IN",
+    "lat": 13.0827,
+    "lon": 80.2707,
+    "radiusKm": 2.8,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "colombo",
+    "cc": "LK",
+    "lat": 6.9271,
+    "lon": 79.8612,
+    "radiusKm": 2.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "kandy",
+    "cc": "LK",
+    "lat": 7.2906,
+    "lon": 80.6337,
+    "radiusKm": 1.3,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "kathmandu",
+    "cc": "NP",
+    "lat": 27.7172,
+    "lon": 85.324,
+    "radiusKm": 2.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "istanbul",
+    "cc": "TR",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "radiusKm": 4.0,
+    "pools": [
+      "ASIA",
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "ankara",
+    "cc": "TR",
+    "lat": 39.9334,
+    "lon": 32.8597,
+    "radiusKm": 2.8,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "izmir",
+    "cc": "TR",
+    "lat": 38.4237,
+    "lon": 27.1428,
+    "radiusKm": 2.4,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "antalya",
+    "cc": "TR",
+    "lat": 36.8969,
+    "lon": 30.7133,
+    "radiusKm": 2.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "bursa",
+    "cc": "TR",
+    "lat": 40.1885,
+    "lon": 29.061,
+    "radiusKm": 2.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "dubai",
+    "cc": "AE",
+    "lat": 25.2048,
+    "lon": 55.2708,
+    "radiusKm": 3.4,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "abu_dhabi",
+    "cc": "AE",
+    "lat": 24.4539,
+    "lon": 54.3773,
+    "radiusKm": 2.5,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "doha",
+    "cc": "QA",
+    "lat": 25.2854,
+    "lon": 51.531,
+    "radiusKm": 2.4,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "muscat",
+    "cc": "OM",
+    "lat": 23.588,
+    "lon": 58.3829,
+    "radiusKm": 2.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "riyadh",
+    "cc": "SA",
+    "lat": 24.7136,
+    "lon": 46.6753,
+    "radiusKm": 3.2,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "jeddah",
+    "cc": "SA",
+    "lat": 21.4858,
+    "lon": 39.1925,
+    "radiusKm": 2.6,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "amman",
+    "cc": "JO",
+    "lat": 31.9454,
+    "lon": 35.9284,
+    "radiusKm": 2.3,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "tel_aviv",
+    "cc": "IL",
+    "lat": 32.0853,
+    "lon": 34.7818,
+    "radiusKm": 2.2,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "jerusalem",
+    "cc": "IL",
+    "lat": 31.7683,
+    "lon": 35.2137,
+    "radiusKm": 2.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "haifa",
+    "cc": "IL",
+    "lat": 32.794,
+    "lon": 34.9896,
+    "radiusKm": 1.6,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "ulaanbaatar",
+    "cc": "MN",
+    "lat": 47.8864,
+    "lon": 106.9057,
+    "radiusKm": 2.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "new_york",
+    "cc": "US",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "radiusKm": 4.5,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "los_angeles",
+    "cc": "US",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "radiusKm": 4.2,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "chicago",
+    "cc": "US",
+    "lat": 41.8781,
+    "lon": -87.6298,
+    "radiusKm": 3.5,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "san_francisco",
+    "cc": "US",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "radiusKm": 2.8,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "seattle",
+    "cc": "US",
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "radiusKm": 2.5,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "miami",
+    "cc": "US",
+    "lat": 25.7617,
+    "lon": -80.1918,
+    "radiusKm": 2.6,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "boston",
+    "cc": "US",
+    "lat": 42.3601,
+    "lon": -71.0589,
+    "radiusKm": 2.4,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "washington",
+    "cc": "US",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "radiusKm": 2.6,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "austin",
+    "cc": "US",
+    "lat": 30.2672,
+    "lon": -97.7431,
+    "radiusKm": 2.3,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "denver",
+    "cc": "US",
+    "lat": 39.7392,
+    "lon": -104.9903,
+    "radiusKm": 2.4,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "phoenix",
+    "cc": "US",
+    "lat": 33.4484,
+    "lon": -112.074,
+    "radiusKm": 2.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "las_vegas",
+    "cc": "US",
+    "lat": 36.1699,
+    "lon": -115.1398,
+    "radiusKm": 2.5,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "new_orleans",
+    "cc": "US",
+    "lat": 29.9511,
+    "lon": -90.0715,
+    "radiusKm": 2.0,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "portland",
+    "cc": "US",
+    "lat": 45.5152,
+    "lon": -122.6784,
+    "radiusKm": 2.1,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "atlanta",
+    "cc": "US",
+    "lat": 33.749,
+    "lon": -84.388,
+    "radiusKm": 2.6,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "philadelphia",
+    "cc": "US",
+    "lat": 39.9526,
+    "lon": -75.1652,
+    "radiusKm": 2.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "dallas",
+    "cc": "US",
+    "lat": 32.7767,
+    "lon": -96.797,
+    "radiusKm": 2.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "houston",
+    "cc": "US",
+    "lat": 29.7604,
+    "lon": -95.3698,
+    "radiusKm": 3.2,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "san_diego",
+    "cc": "US",
+    "lat": 32.7157,
+    "lon": -117.1611,
+    "radiusKm": 2.5,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "minneapolis",
+    "cc": "US",
+    "lat": 44.9778,
+    "lon": -93.265,
+    "radiusKm": 2.2,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "nashville",
+    "cc": "US",
+    "lat": 36.1627,
+    "lon": -86.7816,
+    "radiusKm": 2.0,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "salt_lake_city",
+    "cc": "US",
+    "lat": 40.7608,
+    "lon": -111.891,
+    "radiusKm": 2.0,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "honolulu",
+    "cc": "US",
+    "lat": 21.3069,
+    "lon": -157.8583,
+    "radiusKm": 1.9,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "anchorage",
+    "cc": "US",
+    "lat": 61.2181,
+    "lon": -149.9003,
+    "radiusKm": 1.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "toronto",
+    "cc": "CA",
+    "lat": 43.6532,
+    "lon": -79.3832,
+    "radiusKm": 3.4,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "vancouver",
+    "cc": "CA",
+    "lat": 49.2827,
+    "lon": -123.1207,
+    "radiusKm": 2.6,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "montreal",
+    "cc": "CA",
+    "lat": 45.5017,
+    "lon": -73.5673,
+    "radiusKm": 2.8,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "calgary",
+    "cc": "CA",
+    "lat": 51.0447,
+    "lon": -114.0719,
+    "radiusKm": 2.3,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "ottawa",
+    "cc": "CA",
+    "lat": 45.4215,
+    "lon": -75.6972,
+    "radiusKm": 2.1,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "quebec_city",
+    "cc": "CA",
+    "lat": 46.8139,
+    "lon": -71.208,
+    "radiusKm": 1.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "winnipeg",
+    "cc": "CA",
+    "lat": 49.8951,
+    "lon": -97.1384,
+    "radiusKm": 1.9,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "edmonton",
+    "cc": "CA",
+    "lat": 53.5461,
+    "lon": -113.4938,
+    "radiusKm": 2.2,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "halifax",
+    "cc": "CA",
+    "lat": 44.6488,
+    "lon": -63.5752,
+    "radiusKm": 1.6,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "mexico_city",
+    "cc": "MX",
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "radiusKm": 4.2,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "guadalajara",
+    "cc": "MX",
+    "lat": 20.6597,
+    "lon": -103.3496,
+    "radiusKm": 2.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "monterrey",
+    "cc": "MX",
+    "lat": 25.6866,
+    "lon": -100.3161,
+    "radiusKm": 2.6,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "puebla",
+    "cc": "MX",
+    "lat": 19.0414,
+    "lon": -98.2063,
+    "radiusKm": 2.2,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "merida",
+    "cc": "MX",
+    "lat": 20.9674,
+    "lon": -89.5926,
+    "radiusKm": 2.0,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "oaxaca",
+    "cc": "MX",
+    "lat": 17.0732,
+    "lon": -96.7266,
+    "radiusKm": 1.6,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "cancun",
+    "cc": "MX",
+    "lat": 21.1619,
+    "lon": -86.8515,
+    "radiusKm": 1.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "tijuana",
+    "cc": "MX",
+    "lat": 32.5149,
+    "lon": -117.0382,
+    "radiusKm": 2.0,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "sao_paulo",
+    "cc": "BR",
+    "lat": -23.5505,
+    "lon": -46.6333,
+    "radiusKm": 4.5,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "rio_de_janeiro",
+    "cc": "BR",
+    "lat": -22.9068,
+    "lon": -43.1729,
+    "radiusKm": 3.6,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "brasilia",
+    "cc": "BR",
+    "lat": -15.7975,
+    "lon": -47.8919,
+    "radiusKm": 2.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "curitiba",
+    "cc": "BR",
+    "lat": -25.4284,
+    "lon": -49.2733,
+    "radiusKm": 2.3,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "belo_horizonte",
+    "cc": "BR",
+    "lat": -19.9167,
+    "lon": -43.9345,
+    "radiusKm": 2.5,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "salvador",
+    "cc": "BR",
+    "lat": -12.9714,
+    "lon": -38.5014,
+    "radiusKm": 2.3,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "porto_alegre",
+    "cc": "BR",
+    "lat": -30.0346,
+    "lon": -51.2177,
+    "radiusKm": 2.2,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "florianopolis",
+    "cc": "BR",
+    "lat": -27.5954,
+    "lon": -48.548,
+    "radiusKm": 1.6,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "fortaleza",
+    "cc": "BR",
+    "lat": -3.7319,
+    "lon": -38.5267,
+    "radiusKm": 2.3,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "buenos_aires",
+    "cc": "AR",
+    "lat": -34.6037,
+    "lon": -58.3816,
+    "radiusKm": 4.0,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "cordoba",
+    "cc": "AR",
+    "lat": -31.4201,
+    "lon": -64.1888,
+    "radiusKm": 2.3,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "rosario",
+    "cc": "AR",
+    "lat": -32.9442,
+    "lon": -60.6505,
+    "radiusKm": 2.0,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "mendoza",
+    "cc": "AR",
+    "lat": -32.8895,
+    "lon": -68.8458,
+    "radiusKm": 1.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "bariloche",
+    "cc": "AR",
+    "lat": -41.1335,
+    "lon": -71.3103,
+    "radiusKm": 1.2,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "ushuaia",
+    "cc": "AR",
+    "lat": -54.8019,
+    "lon": -68.303,
+    "radiusKm": 1.0,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "santiago",
+    "cc": "CL",
+    "lat": -33.4489,
+    "lon": -70.6693,
+    "radiusKm": 3.4,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "valparaiso",
+    "cc": "CL",
+    "lat": -33.0472,
+    "lon": -71.6127,
+    "radiusKm": 1.6,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "concepcion",
+    "cc": "CL",
+    "lat": -36.8201,
+    "lon": -73.0444,
+    "radiusKm": 1.6,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "antofagasta",
+    "cc": "CL",
+    "lat": -23.6509,
+    "lon": -70.3975,
+    "radiusKm": 1.5,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "punta_arenas",
+    "cc": "CL",
+    "lat": -53.1638,
+    "lon": -70.9171,
+    "radiusKm": 1.2,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "bogota",
+    "cc": "CO",
+    "lat": 4.711,
+    "lon": -74.0721,
+    "radiusKm": 3.4,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "medellin",
+    "cc": "CO",
+    "lat": 6.2476,
+    "lon": -75.5658,
+    "radiusKm": 2.3,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "cartagena",
+    "cc": "CO",
+    "lat": 10.391,
+    "lon": -75.4794,
+    "radiusKm": 1.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "cali",
+    "cc": "CO",
+    "lat": 3.4516,
+    "lon": -76.532,
+    "radiusKm": 2.2,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "lima",
+    "cc": "PE",
+    "lat": -12.0464,
+    "lon": -77.0428,
+    "radiusKm": 3.4,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "cusco",
+    "cc": "PE",
+    "lat": -13.5319,
+    "lon": -71.9675,
+    "radiusKm": 1.6,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "arequipa",
+    "cc": "PE",
+    "lat": -16.409,
+    "lon": -71.5375,
+    "radiusKm": 1.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "quito",
+    "cc": "EC",
+    "lat": -0.1807,
+    "lon": -78.4678,
+    "radiusKm": 2.4,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "guayaquil",
+    "cc": "EC",
+    "lat": -2.171,
+    "lon": -79.9224,
+    "radiusKm": 2.3,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "cuenca",
+    "cc": "EC",
+    "lat": -2.9001,
+    "lon": -79.0059,
+    "radiusKm": 1.5,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "montevideo",
+    "cc": "UY",
+    "lat": -34.9011,
+    "lon": -56.1645,
+    "radiusKm": 2.4,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "punta_del_este",
+    "cc": "UY",
+    "lat": -34.9667,
+    "lon": -54.95,
+    "radiusKm": 1.2,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "asuncion",
+    "cc": "PY",
+    "lat": -25.2637,
+    "lon": -57.5759,
+    "radiusKm": 2.0,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "la_paz",
+    "cc": "BO",
+    "lat": -16.4897,
+    "lon": -68.1193,
+    "radiusKm": 2.0,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "santa_cruz",
+    "cc": "BO",
+    "lat": -17.7833,
+    "lon": -63.1821,
+    "radiusKm": 2.0,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "san_jose_cr",
+    "cc": "CR",
+    "lat": 9.9281,
+    "lon": -84.0907,
+    "radiusKm": 1.9,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "panama_city",
+    "cc": "PA",
+    "lat": 8.9824,
+    "lon": -79.5199,
+    "radiusKm": 2.1,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "santo_domingo",
+    "cc": "DO",
+    "lat": 18.4861,
+    "lon": -69.9312,
+    "radiusKm": 2.3,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "sydney",
+    "cc": "AU",
+    "lat": -33.8688,
+    "lon": 151.2093,
+    "radiusKm": 3.6,
+    "pools": [
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "melbourne",
+    "cc": "AU",
+    "lat": -37.8136,
+    "lon": 144.9631,
+    "radiusKm": 3.4,
+    "pools": [
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "brisbane",
+    "cc": "AU",
+    "lat": -27.4698,
+    "lon": 153.0251,
+    "radiusKm": 2.6,
+    "pools": []
+  },
+  {
+    "id": "perth",
+    "cc": "AU",
+    "lat": -31.9505,
+    "lon": 115.8605,
+    "radiusKm": 2.5,
+    "pools": []
+  },
+  {
+    "id": "adelaide",
+    "cc": "AU",
+    "lat": -34.9285,
+    "lon": 138.6007,
+    "radiusKm": 2.2,
+    "pools": []
+  },
+  {
+    "id": "hobart",
+    "cc": "AU",
+    "lat": -42.8821,
+    "lon": 147.3272,
+    "radiusKm": 1.5,
+    "pools": []
+  },
+  {
+    "id": "cairns",
+    "cc": "AU",
+    "lat": -16.9186,
+    "lon": 145.7781,
+    "radiusKm": 1.4,
+    "pools": []
+  },
+  {
+    "id": "auckland",
+    "cc": "NZ",
+    "lat": -36.8485,
+    "lon": 174.7633,
+    "radiusKm": 2.6,
+    "pools": [
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "wellington",
+    "cc": "NZ",
+    "lat": -41.2865,
+    "lon": 174.7762,
+    "radiusKm": 1.8,
+    "pools": []
+  },
+  {
+    "id": "christchurch",
+    "cc": "NZ",
+    "lat": -43.5321,
+    "lon": 172.6362,
+    "radiusKm": 2.0,
+    "pools": []
+  },
+  {
+    "id": "queenstown",
+    "cc": "NZ",
+    "lat": -45.0312,
+    "lon": 168.6626,
+    "radiusKm": 1.1,
+    "pools": []
+  },
+  {
+    "id": "cape_town",
+    "cc": "ZA",
+    "lat": -33.9249,
+    "lon": 18.4241,
+    "radiusKm": 2.8,
+    "pools": [
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "johannesburg",
+    "cc": "ZA",
+    "lat": -26.2041,
+    "lon": 28.0473,
+    "radiusKm": 3.2,
+    "pools": [
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "durban",
+    "cc": "ZA",
+    "lat": -29.8587,
+    "lon": 31.0218,
+    "radiusKm": 2.3,
+    "pools": []
+  },
+  {
+    "id": "pretoria",
+    "cc": "ZA",
+    "lat": -25.7479,
+    "lon": 28.2293,
+    "radiusKm": 2.2,
+    "pools": []
+  },
+  {
+    "id": "cairo",
+    "cc": "EG",
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "radiusKm": 3.8,
+    "pools": [
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "alexandria",
+    "cc": "EG",
+    "lat": 31.2001,
+    "lon": 29.9187,
+    "radiusKm": 2.5,
+    "pools": []
+  },
+  {
+    "id": "marrakesh",
+    "cc": "MA",
+    "lat": 31.6295,
+    "lon": -7.9811,
+    "radiusKm": 2.1,
+    "pools": []
+  },
+  {
+    "id": "casablanca",
+    "cc": "MA",
+    "lat": 33.5731,
+    "lon": -7.5898,
+    "radiusKm": 2.8,
+    "pools": [
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "rabat",
+    "cc": "MA",
+    "lat": 34.0209,
+    "lon": -6.8416,
+    "radiusKm": 1.9,
+    "pools": []
+  },
+  {
+    "id": "tangier",
+    "cc": "MA",
+    "lat": 35.7595,
+    "lon": -5.834,
+    "radiusKm": 1.8,
+    "pools": []
+  },
+  {
+    "id": "tunis",
+    "cc": "TN",
+    "lat": 36.8065,
+    "lon": 10.1815,
+    "radiusKm": 2.2,
+    "pools": []
+  },
+  {
+    "id": "nairobi",
+    "cc": "KE",
+    "lat": -1.2921,
+    "lon": 36.8219,
+    "radiusKm": 2.6,
+    "pools": [
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "mombasa",
+    "cc": "KE",
+    "lat": -4.0435,
+    "lon": 39.6682,
+    "radiusKm": 1.8,
+    "pools": []
+  },
+  {
+    "id": "dar_es_salaam",
+    "cc": "TZ",
+    "lat": -6.7924,
+    "lon": 39.2083,
+    "radiusKm": 2.4,
+    "pools": []
+  },
+  {
+    "id": "lagos",
+    "cc": "NG",
+    "lat": 6.5244,
+    "lon": 3.3792,
+    "radiusKm": 3.2,
+    "pools": [
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "accra",
+    "cc": "GH",
+    "lat": 5.6037,
+    "lon": -0.187,
+    "radiusKm": 2.2,
+    "pools": []
+  },
+  {
+    "id": "dakar",
+    "cc": "SN",
+    "lat": 14.7167,
+    "lon": -17.4677,
+    "radiusKm": 2.1,
+    "pools": []
+  },
+  {
+    "id": "addis_ababa",
+    "cc": "ET",
+    "lat": 9.032,
+    "lon": 38.7469,
+    "radiusKm": 2.4,
+    "pools": []
+  },
+  {
+    "id": "windhoek",
+    "cc": "NA",
+    "lat": -22.5609,
+    "lon": 17.0658,
+    "radiusKm": 1.6,
+    "pools": []
+  },
+  {
+    "id": "gaborone",
+    "cc": "BW",
+    "lat": -24.6282,
+    "lon": 25.9231,
+    "radiusKm": 1.5,
+    "pools": []
+  },
+  {
+    "id": "kigali",
+    "cc": "RW",
+    "lat": -1.9441,
+    "lon": 30.0619,
+    "radiusKm": 1.7,
+    "pools": []
+  },
+  {
+    "id": "cardiff",
+    "cc": "GB",
+    "lat": 51.4816,
+    "lon": -3.1791,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "belfast",
+    "cc": "GB",
+    "lat": 54.5973,
+    "lon": -5.9301,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "cork",
+    "cc": "IE",
+    "lat": 51.8985,
+    "lon": -8.4756,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "montpellier",
+    "cc": "FR",
+    "lat": 43.6108,
+    "lon": 3.8767,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "rennes",
+    "cc": "FR",
+    "lat": 48.1173,
+    "lon": -1.6778,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "palma",
+    "cc": "ES",
+    "lat": 39.5696,
+    "lon": 2.6502,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "zaragoza",
+    "cc": "ES",
+    "lat": 41.6488,
+    "lon": -0.8891,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "coimbra",
+    "cc": "PT",
+    "lat": 40.2033,
+    "lon": -8.4103,
+    "radiusKm": 1.2,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "venice",
+    "cc": "IT",
+    "lat": 45.4408,
+    "lon": 12.3155,
+    "radiusKm": 1.3,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "genoa",
+    "cc": "IT",
+    "lat": 44.4056,
+    "lon": 8.9463,
+    "radiusKm": 1.7,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "bari",
+    "cc": "IT",
+    "lat": 41.1171,
+    "lon": 16.8719,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "bremen",
+    "cc": "DE",
+    "lat": 53.0793,
+    "lon": 8.8017,
+    "radiusKm": 1.8,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "hannover",
+    "cc": "DE",
+    "lat": 52.3759,
+    "lon": 9.732,
+    "radiusKm": 1.9,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "freiburg",
+    "cc": "DE",
+    "lat": 47.999,
+    "lon": 7.8421,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "groningen",
+    "cc": "NL",
+    "lat": 53.2194,
+    "lon": 6.5665,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "bruges",
+    "cc": "BE",
+    "lat": 51.2093,
+    "lon": 3.2247,
+    "radiusKm": 1.2,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "lausanne",
+    "cc": "CH",
+    "lat": 46.5197,
+    "lon": 6.6323,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "linz",
+    "cc": "AT",
+    "lat": 48.3069,
+    "lon": 14.2858,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "lodz",
+    "cc": "PL",
+    "lat": 51.7592,
+    "lon": 19.456,
+    "radiusKm": 2.0,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "lublin",
+    "cc": "PL",
+    "lat": 51.2465,
+    "lon": 22.5684,
+    "radiusKm": 1.5,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "plzen",
+    "cc": "CZ",
+    "lat": 49.7384,
+    "lon": 13.3736,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "szeged",
+    "cc": "HU",
+    "lat": 46.253,
+    "lon": 20.1414,
+    "radiusKm": 1.3,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "timisoara",
+    "cc": "RO",
+    "lat": 45.7489,
+    "lon": 21.2087,
+    "radiusKm": 1.6,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "patras",
+    "cc": "GR",
+    "lat": 38.2466,
+    "lon": 21.7346,
+    "radiusKm": 1.3,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "stavanger",
+    "cc": "NO",
+    "lat": 58.97,
+    "lon": 5.7331,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "oulu",
+    "cc": "FI",
+    "lat": 65.0121,
+    "lon": 25.4651,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "rijeka",
+    "cc": "HR",
+    "lat": 45.3271,
+    "lon": 14.4422,
+    "radiusKm": 1.3,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "nis",
+    "cc": "RS",
+    "lat": 43.3209,
+    "lon": 21.8958,
+    "radiusKm": 1.4,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "klaipeda",
+    "cc": "LT",
+    "lat": 55.7033,
+    "lon": 21.1443,
+    "radiusKm": 1.3,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "tula",
+    "cc": "RU",
+    "lat": 54.1931,
+    "lon": 37.6173,
+    "radiusKm": 1.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "saratov",
+    "cc": "RU",
+    "lat": 51.5336,
+    "lon": 46.0343,
+    "radiusKm": 1.8,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "barnaul",
+    "cc": "RU",
+    "lat": 53.3474,
+    "lon": 83.7788,
+    "radiusKm": 1.7,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "vladimir",
+    "cc": "RU",
+    "lat": 56.129,
+    "lon": 40.4066,
+    "radiusKm": 1.4,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "stavropol",
+    "cc": "RU",
+    "lat": 45.0445,
+    "lon": 41.969,
+    "radiusKm": 1.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "mogilev",
+    "cc": "BY",
+    "lat": 53.9007,
+    "lon": 30.3313,
+    "radiusKm": 1.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "ust_kamenogorsk",
+    "cc": "KZ",
+    "lat": 49.9483,
+    "lon": 82.6278,
+    "radiusKm": 1.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "pavlodar",
+    "cc": "KZ",
+    "lat": 52.2873,
+    "lon": 76.9674,
+    "radiusKm": 1.6,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "urgench",
+    "cc": "UZ",
+    "lat": 41.55,
+    "lon": 60.6333,
+    "radiusKm": 1.3,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "nagoya",
+    "cc": "JP",
+    "lat": 35.1815,
+    "lon": 136.9066,
+    "radiusKm": 2.8,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "kanazawa",
+    "cc": "JP",
+    "lat": 36.5613,
+    "lon": 136.6562,
+    "radiusKm": 1.6,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "gwangju",
+    "cc": "KR",
+    "lat": 35.1595,
+    "lon": 126.8526,
+    "radiusKm": 2.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "hualien",
+    "cc": "TW",
+    "lat": 23.9872,
+    "lon": 121.6016,
+    "radiusKm": 1.3,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "ipoh",
+    "cc": "MY",
+    "lat": 4.5975,
+    "lon": 101.0901,
+    "radiusKm": 1.6,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "medan",
+    "cc": "ID",
+    "lat": 3.5952,
+    "lon": 98.6722,
+    "radiusKm": 2.2,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "iloilo",
+    "cc": "PH",
+    "lat": 10.7202,
+    "lon": 122.5621,
+    "radiusKm": 1.5,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "nanjing",
+    "cc": "CN",
+    "lat": 32.0603,
+    "lon": 118.7969,
+    "radiusKm": 3.0,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "qingdao",
+    "cc": "CN",
+    "lat": 36.0671,
+    "lon": 120.3826,
+    "radiusKm": 2.6,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "pune",
+    "cc": "IN",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "radiusKm": 2.6,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "ahmedabad",
+    "cc": "IN",
+    "lat": 23.0225,
+    "lon": 72.5714,
+    "radiusKm": 2.6,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "trabzon",
+    "cc": "TR",
+    "lat": 41.0027,
+    "lon": 39.7168,
+    "radiusKm": 1.5,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "charlotte",
+    "cc": "US",
+    "lat": 35.2271,
+    "lon": -80.8431,
+    "radiusKm": 2.2,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "pittsburgh",
+    "cc": "US",
+    "lat": 40.4406,
+    "lon": -79.9959,
+    "radiusKm": 2.0,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "detroit",
+    "cc": "US",
+    "lat": 42.3314,
+    "lon": -83.0458,
+    "radiusKm": 2.4,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "st_louis",
+    "cc": "US",
+    "lat": 38.627,
+    "lon": -90.1994,
+    "radiusKm": 2.1,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "victoria",
+    "cc": "CA",
+    "lat": 48.4284,
+    "lon": -123.3656,
+    "radiusKm": 1.5,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "queretaro",
+    "cc": "MX",
+    "lat": 20.5888,
+    "lon": -100.3899,
+    "radiusKm": 1.8,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "recife",
+    "cc": "BR",
+    "lat": -8.0476,
+    "lon": -34.877,
+    "radiusKm": 2.2,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "salta",
+    "cc": "AR",
+    "lat": -24.7821,
+    "lon": -65.4232,
+    "radiusKm": 1.5,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "la_serena",
+    "cc": "CL",
+    "lat": -29.9027,
+    "lon": -71.2519,
+    "radiusKm": 1.4,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "bucaramanga",
+    "cc": "CO",
+    "lat": 7.1193,
+    "lon": -73.1227,
+    "radiusKm": 1.6,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "trujillo",
+    "cc": "PE",
+    "lat": -8.1116,
+    "lon": -79.0287,
+    "radiusKm": 1.7,
+    "pools": [
+      "AMERICAS"
+    ]
+  }
+]

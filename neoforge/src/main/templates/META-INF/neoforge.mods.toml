@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/purelyugly/earth-gps/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+iconFile="assets/earthgps/icon.png"
+bannerFile="assets/earthgps/icon.png"
+iconBlur=false
+displayURL="https://github.com/purelyugly/earth-gps"
+authors="purelyugly"
+description='''
+Guess real-world locations in Minecraft, play with friends, or explore places with search, routes, and bookmarks. Connect Arnis to generate terrain.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.3,26.4)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[mixins]]
+    config="earthgps.neoforge.mixins.json"

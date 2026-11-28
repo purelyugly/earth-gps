@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "path": "common/src/main/resources/assets/earthgps/solo_locations.json",
+      "sha256": "8228240d8e27a8c15a4cb81a43c21dc08be8e6345acc48ad2f75ea9d2739504e",
+      "entries": 409
+    },
+    {
+      "path": "common/src/main/resources/assets/earthgps/solo_landmarks.json",
+      "sha256": "7b6889b52b00c70d28a80fec325a4d3329ac80e1cbc4227edd1104536ba160ca",
+      "entries": 77
+    }
+  ],
+  "verification": {
+    "checked": [
+      "Unique IDs and coordinates within each catalog",
+      "Finite geographic coordinate ranges and gameplay radius bounds",
+      "Known location pools",
+      "Required English and Russian localization keys",
+      "Landmark spawn distances between 15 and 220 meters",
+      "Existing SoloLocationCatalogTest and SoloLandmarkCatalogTest passed"
+    ],
+    "limitations": [
+      "Individual coordinates, article references, and translations have not all been independently verified."
+    ]
+  }
+}

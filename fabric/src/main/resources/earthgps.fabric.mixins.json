@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.earthgps.fabric.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ServerLevelMixin",
+    "ThrownEnderpearlMixin",
+    "WorldDimensionsMixin"
+  ],
+  "client": [
+    "ClientWaypointManagerMixin",
+    "EntityRenderDispatcherMixin",
+    "FogRendererMixin",
+    "KeyboardInputMixin",
+    "MouseHandlerMixin",
+    "PlayerTabOverlayMixin",
+    "SkyRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

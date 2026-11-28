@@ -1,0 +1,904 @@
+[
+  {
+    "id": "eiffel_tower",
+    "countryCode": "FR",
+    "lat": 48.8584,
+    "lon": 2.2945,
+    "spawnLat": 48.8576,
+    "spawnLon": 2.2955,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "louvre_pyramid",
+    "countryCode": "FR",
+    "lat": 48.861,
+    "lon": 2.3359,
+    "spawnLat": 48.8609,
+    "spawnLon": 2.3348,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "arc_de_triomphe",
+    "countryCode": "FR",
+    "lat": 48.8738,
+    "lon": 2.295,
+    "spawnLat": 48.8732,
+    "spawnLon": 2.2962,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "notre_dame_paris",
+    "countryCode": "FR",
+    "lat": 48.853,
+    "lon": 2.3499,
+    "spawnLat": 48.8532,
+    "spawnLon": 2.3486,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "colosseum",
+    "countryCode": "IT",
+    "lat": 41.8902,
+    "lon": 12.4922,
+    "spawnLat": 41.8909,
+    "spawnLon": 12.491,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "trevi_fountain",
+    "countryCode": "IT",
+    "lat": 41.9009,
+    "lon": 12.4833,
+    "spawnLat": 41.9005,
+    "spawnLon": 12.4833,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "pantheon_rome",
+    "countryCode": "IT",
+    "lat": 41.8986,
+    "lon": 12.4769,
+    "spawnLat": 41.8992,
+    "spawnLon": 12.4768,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "st_peters_basilica",
+    "countryCode": "VA",
+    "lat": 41.9022,
+    "lon": 12.4539,
+    "spawnLat": 41.9022,
+    "spawnLon": 12.4552,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "leaning_tower_pisa",
+    "countryCode": "IT",
+    "lat": 43.723,
+    "lon": 10.3966,
+    "spawnLat": 43.7232,
+    "spawnLon": 10.3956,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "florence_cathedral",
+    "countryCode": "IT",
+    "lat": 43.7731,
+    "lon": 11.256,
+    "spawnLat": 43.7732,
+    "spawnLon": 11.2546,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "st_marks_basilica",
+    "countryCode": "IT",
+    "lat": 45.4345,
+    "lon": 12.3397,
+    "spawnLat": 45.4342,
+    "spawnLon": 12.3385,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "sagrada_familia",
+    "countryCode": "ES",
+    "lat": 41.4036,
+    "lon": 2.1744,
+    "spawnLat": 41.4043,
+    "spawnLon": 2.1753,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "big_ben",
+    "countryCode": "GB",
+    "lat": 51.5007,
+    "lon": -0.1246,
+    "spawnLat": 51.5008,
+    "spawnLon": -0.1258,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "tower_bridge",
+    "countryCode": "GB",
+    "lat": 51.5055,
+    "lon": -0.0754,
+    "spawnLat": 51.5046,
+    "spawnLon": -0.0748,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "buckingham_palace",
+    "countryCode": "GB",
+    "lat": 51.5014,
+    "lon": -0.1419,
+    "spawnLat": 51.5018,
+    "spawnLon": -0.1404,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "brandenburg_gate",
+    "countryCode": "DE",
+    "lat": 52.5163,
+    "lon": 13.3777,
+    "spawnLat": 52.5163,
+    "spawnLon": 13.379,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "cologne_cathedral",
+    "countryCode": "DE",
+    "lat": 50.9413,
+    "lon": 6.9583,
+    "spawnLat": 50.9417,
+    "spawnLon": 6.9571,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "neuschwanstein",
+    "countryCode": "DE",
+    "lat": 47.5576,
+    "lon": 10.7498,
+    "spawnLat": 47.5574,
+    "spawnLon": 10.7484,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "parthenon",
+    "countryCode": "GR",
+    "lat": 37.9715,
+    "lon": 23.7267,
+    "spawnLat": 37.9717,
+    "spawnLon": 23.7254,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "prague_orloj",
+    "countryCode": "CZ",
+    "lat": 50.087,
+    "lon": 14.4208,
+    "spawnLat": 50.0871,
+    "spawnLon": 14.4216,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "charles_bridge",
+    "countryCode": "CZ",
+    "lat": 50.0865,
+    "lon": 14.4114,
+    "spawnLat": 50.0863,
+    "spawnLon": 14.4127,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "st_stephens_vienna",
+    "countryCode": "AT",
+    "lat": 48.2085,
+    "lon": 16.3731,
+    "spawnLat": 48.2083,
+    "spawnLon": 16.3719,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "dam_palace",
+    "countryCode": "NL",
+    "lat": 52.3732,
+    "lon": 4.8914,
+    "spawnLat": 52.3731,
+    "spawnLon": 4.8926,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "hallgrimskirkja",
+    "countryCode": "IS",
+    "lat": 64.1417,
+    "lon": -21.9266,
+    "spawnLat": 64.1422,
+    "spawnLon": -21.9279,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "hungarian_parliament",
+    "countryCode": "HU",
+    "lat": 47.5071,
+    "lon": 19.0457,
+    "spawnLat": 47.5067,
+    "spawnLon": 19.0472,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "atomium",
+    "countryCode": "BE",
+    "lat": 50.8949,
+    "lon": 4.3415,
+    "spawnLat": 50.8943,
+    "spawnLon": 4.3426,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "alhambra",
+    "countryCode": "ES",
+    "lat": 37.1761,
+    "lon": -3.5881,
+    "spawnLat": 37.1769,
+    "spawnLon": -3.5892,
+    "pools": [
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "hagia_sophia",
+    "countryCode": "TR",
+    "lat": 41.0086,
+    "lon": 28.9802,
+    "spawnLat": 41.0079,
+    "spawnLon": 28.9793,
+    "pools": [
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "saint_basils",
+    "countryCode": "RU",
+    "lat": 55.7525,
+    "lon": 37.6231,
+    "spawnLat": 55.7534,
+    "spawnLon": 37.6223,
+    "pools": [
+      "CIS",
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "spasskaya_tower",
+    "countryCode": "RU",
+    "lat": 55.7525,
+    "lon": 37.6214,
+    "spawnLat": 55.7534,
+    "spawnLon": 37.622,
+    "pools": [
+      "CIS",
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "bolshoi_theatre",
+    "countryCode": "RU",
+    "lat": 55.7602,
+    "lon": 37.6186,
+    "spawnLat": 55.7592,
+    "spawnLon": 37.6188,
+    "pools": [
+      "CIS",
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "hermitage",
+    "countryCode": "RU",
+    "lat": 59.9398,
+    "lon": 30.3146,
+    "spawnLat": 59.939,
+    "spawnLon": 30.3156,
+    "pools": [
+      "CIS",
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "savior_on_blood",
+    "countryCode": "RU",
+    "lat": 59.94,
+    "lon": 30.3289,
+    "spawnLat": 59.9396,
+    "spawnLon": 30.3277,
+    "pools": [
+      "CIS",
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "saint_isaacs",
+    "countryCode": "RU",
+    "lat": 59.9341,
+    "lon": 30.3061,
+    "spawnLat": 59.9333,
+    "spawnLon": 30.3071,
+    "pools": [
+      "CIS",
+      "EUROPE",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "kul_sharif",
+    "countryCode": "RU",
+    "lat": 55.7983,
+    "lon": 49.1052,
+    "spawnLat": 55.7989,
+    "spawnLon": 49.1063,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "motherland_calls",
+    "countryCode": "RU",
+    "lat": 48.7424,
+    "lon": 44.537,
+    "spawnLat": 48.7416,
+    "spawnLon": 44.5364,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "golden_gate_vladimir",
+    "countryCode": "RU",
+    "lat": 56.1267,
+    "lon": 40.397,
+    "spawnLat": 56.1265,
+    "spawnLon": 40.3958,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "registan",
+    "countryCode": "UZ",
+    "lat": 39.6548,
+    "lon": 66.9757,
+    "spawnLat": 39.6542,
+    "spawnLon": 66.9756,
+    "pools": [
+      "CIS",
+      "ASIA"
+    ]
+  },
+  {
+    "id": "baiterek",
+    "countryCode": "KZ",
+    "lat": 51.1283,
+    "lon": 71.4305,
+    "spawnLat": 51.1281,
+    "spawnLon": 71.4292,
+    "pools": [
+      "CIS",
+      "ASIA"
+    ]
+  },
+  {
+    "id": "flame_towers",
+    "countryCode": "AZ",
+    "lat": 40.3596,
+    "lon": 49.8271,
+    "spawnLat": 40.3592,
+    "spawnLon": 49.8286,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "minsk_gates",
+    "countryCode": "BY",
+    "lat": 53.8906,
+    "lon": 27.5504,
+    "spawnLat": 53.8909,
+    "spawnLon": 27.5517,
+    "pools": [
+      "CIS",
+      "EUROPE"
+    ]
+  },
+  {
+    "id": "cascade_yerevan",
+    "countryCode": "AM",
+    "lat": 40.1912,
+    "lon": 44.5155,
+    "spawnLat": 40.1902,
+    "spawnLon": 44.5156,
+    "pools": [
+      "CIS"
+    ]
+  },
+  {
+    "id": "tokyo_tower",
+    "countryCode": "JP",
+    "lat": 35.6586,
+    "lon": 139.7454,
+    "spawnLat": 35.6578,
+    "spawnLon": 139.7463,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "senso_ji",
+    "countryCode": "JP",
+    "lat": 35.7148,
+    "lon": 139.7967,
+    "spawnLat": 35.7138,
+    "spawnLon": 139.7966,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "kiyomizu_dera",
+    "countryCode": "JP",
+    "lat": 34.9949,
+    "lon": 135.785,
+    "spawnLat": 34.9946,
+    "spawnLon": 135.7839,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "osaka_castle",
+    "countryCode": "JP",
+    "lat": 34.6873,
+    "lon": 135.5262,
+    "spawnLat": 34.6863,
+    "spawnLon": 135.5256,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "taj_mahal",
+    "countryCode": "IN",
+    "lat": 27.1751,
+    "lon": 78.0421,
+    "spawnLat": 27.174,
+    "spawnLon": 78.0421,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "india_gate",
+    "countryCode": "IN",
+    "lat": 28.6129,
+    "lon": 77.2295,
+    "spawnLat": 28.6128,
+    "spawnLon": 77.2281,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "petronas_towers",
+    "countryCode": "MY",
+    "lat": 3.1579,
+    "lon": 101.7116,
+    "spawnLat": 3.1568,
+    "spawnLon": 101.7124,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "marina_bay_sands",
+    "countryCode": "SG",
+    "lat": 1.2834,
+    "lon": 103.8607,
+    "spawnLat": 1.2838,
+    "spawnLon": 103.8594,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "merlion",
+    "countryCode": "SG",
+    "lat": 1.2868,
+    "lon": 103.8545,
+    "spawnLat": 1.2864,
+    "spawnLon": 103.8538,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "taipei_101",
+    "countryCode": "TW",
+    "lat": 25.0339,
+    "lon": 121.5645,
+    "spawnLat": 25.0342,
+    "spawnLon": 121.5632,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "burj_khalifa",
+    "countryCode": "AE",
+    "lat": 25.1972,
+    "lon": 55.2744,
+    "spawnLat": 25.1961,
+    "spawnLon": 55.2752,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "gyeongbokgung",
+    "countryCode": "KR",
+    "lat": 37.5796,
+    "lon": 126.977,
+    "spawnLat": 37.5786,
+    "spawnLon": 126.977,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "temple_of_heaven",
+    "countryCode": "CN",
+    "lat": 39.8837,
+    "lon": 116.4126,
+    "spawnLat": 39.8827,
+    "spawnLon": 116.4126,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "forbidden_city",
+    "countryCode": "CN",
+    "lat": 39.9163,
+    "lon": 116.3972,
+    "spawnLat": 39.9152,
+    "spawnLon": 116.3972,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "angkor_wat",
+    "countryCode": "KH",
+    "lat": 13.4125,
+    "lon": 103.867,
+    "spawnLat": 13.4125,
+    "spawnLon": 103.8657,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "wat_arun",
+    "countryCode": "TH",
+    "lat": 13.7437,
+    "lon": 100.4889,
+    "spawnLat": 13.7439,
+    "spawnLon": 100.4899,
+    "pools": [
+      "ASIA",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "shwedagon",
+    "countryCode": "MM",
+    "lat": 16.7984,
+    "lon": 96.1496,
+    "spawnLat": 16.7975,
+    "spawnLon": 96.1496,
+    "pools": [
+      "ASIA"
+    ]
+  },
+  {
+    "id": "statue_of_liberty",
+    "countryCode": "US",
+    "lat": 40.6892,
+    "lon": -74.0445,
+    "spawnLat": 40.6897,
+    "spawnLon": -74.0436,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "empire_state",
+    "countryCode": "US",
+    "lat": 40.7484,
+    "lon": -73.9857,
+    "spawnLat": 40.7482,
+    "spawnLon": -73.9844,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "golden_gate",
+    "countryCode": "US",
+    "lat": 37.8078,
+    "lon": -122.4751,
+    "spawnLat": 37.8076,
+    "spawnLon": -122.4765,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "white_house",
+    "countryCode": "US",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "spawnLat": 38.8986,
+    "spawnLon": -77.0365,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "lincoln_memorial",
+    "countryCode": "US",
+    "lat": 38.8893,
+    "lon": -77.0502,
+    "spawnLat": 38.8893,
+    "spawnLon": -77.0488,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "space_needle",
+    "countryCode": "US",
+    "lat": 47.6205,
+    "lon": -122.3493,
+    "spawnLat": 47.6212,
+    "spawnLon": -122.3502,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "cloud_gate",
+    "countryCode": "US",
+    "lat": 41.8827,
+    "lon": -87.6233,
+    "spawnLat": 41.8827,
+    "spawnLon": -87.6223,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "cn_tower",
+    "countryCode": "CA",
+    "lat": 43.6426,
+    "lon": -79.3871,
+    "spawnLat": 43.642,
+    "spawnLon": -79.386,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "christ_redeemer",
+    "countryCode": "BR",
+    "lat": -22.9519,
+    "lon": -43.2105,
+    "spawnLat": -22.9524,
+    "spawnLon": -43.2098,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "angel_independence",
+    "countryCode": "MX",
+    "lat": 19.427,
+    "lon": -99.1677,
+    "spawnLat": 19.4274,
+    "spawnLon": -99.1667,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "bellas_artes",
+    "countryCode": "MX",
+    "lat": 19.4352,
+    "lon": -99.1412,
+    "spawnLat": 19.4345,
+    "spawnLon": -99.1419,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "obelisco",
+    "countryCode": "AR",
+    "lat": -34.6037,
+    "lon": -58.3816,
+    "spawnLat": -34.6046,
+    "spawnLon": -58.3815,
+    "pools": [
+      "AMERICAS",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "chichen_itza",
+    "countryCode": "MX",
+    "lat": 20.683,
+    "lon": -88.5686,
+    "spawnLat": 20.6839,
+    "spawnLon": -88.5686,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "machu_picchu",
+    "countryCode": "PE",
+    "lat": -13.1631,
+    "lon": -72.545,
+    "spawnLat": -13.1637,
+    "spawnLon": -72.5444,
+    "pools": [
+      "AMERICAS"
+    ]
+  },
+  {
+    "id": "great_pyramid",
+    "countryCode": "EG",
+    "lat": 29.9792,
+    "lon": 31.1342,
+    "spawnLat": 29.9803,
+    "spawnLon": 31.1342,
+    "pools": [
+      "WORLD"
+    ]
+  },
+  {
+    "id": "sydney_opera",
+    "countryCode": "AU",
+    "lat": -33.8568,
+    "lon": 151.2153,
+    "spawnLat": -33.8577,
+    "spawnLon": 151.215,
+    "pools": [
+      "WORLD",
+      "METROPOLIS"
+    ]
+  },
+  {
+    "id": "hassan_ii",
+    "countryCode": "MA",
+    "lat": 33.6084,
+    "lon": -7.6327,
+    "spawnLat": 33.6075,
+    "spawnLon": -7.6321,
+    "pools": [
+      "WORLD"
+    ]
+  },
+  {
+    "id": "petra_khazneh",
+    "countryCode": "JO",
+    "lat": 30.3222,
+    "lon": 35.4517,
+    "spawnLat": 30.3225,
+    "spawnLon": 35.4525,
+    "pools": [
+      "WORLD"
+    ]
+  }
+]

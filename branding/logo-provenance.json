@@ -1,0 +1,19 @@
+{
+  "source": "branding/earthgps-logo-pro.aseprite",
+  "source_sha256": "906733b023da586d7cbdc47c0aa09c8aec443557b58324dde214ef7e507e7e37",
+  "origin": "Original artwork by the EarthGPS author",
+  "logical_size": [
+    64,
+    64
+  ],
+  "export_size": [
+    512,
+    512
+  ],
+  "export_process": "Aseprite CLI integer scaling",
+  "exports": [
+    "branding/earthgps-logo.png",
+    "common/src/main/resources/assets/earthgps/icon.png"
+  ],
+  "export_sha256": "b750143fb7654072cc24518744c55c7504e1dc0b29eb2f29d95d7bda26437a9d"
+}
