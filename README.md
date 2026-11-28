@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="branding/earthgps-logo.png" alt="EarthGPS logo" width="112" height="112">
+  <img src="branding/github-header.png" alt="EarthGPS — Guess real places. Explore Earth." width="960">
 </p>
-
-<h1 align="center">EarthGPS</h1>
-
-<p align="center"><strong>Guess real places. Explore Earth.</strong></p>
 
 <p align="center">
   <a href="#in-game">In game</a> ·
