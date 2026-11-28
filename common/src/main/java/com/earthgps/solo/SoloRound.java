@@ -1090,11 +1090,16 @@ public final class SoloRound {
                     pendingEvents = preparedEvents;
                     pendingIntel = preparedIntel;
                     int sizeBlocks = match.config().arenaSize().blocks();
+                    SoloWorldHistory history = SoloWorldHistory.get(server.overworld());
                     pendingZoneId = ctx.arnisService().generateSoloArea(
                             activeGen, resolved.lat(), resolved.lon(), sizeBlocks,
-                            cleaner.busyOrPendingZoneIds(), preparedEvents.forceWinter(), preparedEvents.postApocalyptic());
+                            cleaner.busyOrPendingZoneIds(), history.nextZoneId(),
+                            preparedEvents.forceWinter(), preparedEvents.postApocalyptic());
                     if (pendingZoneId < 0) failPreparation(server, false);
-                    else cleaner.markZoneAllocated(pendingZoneId);
+                    else {
+                        cleaner.markZoneAllocated(pendingZoneId);
+                        history.recordAllocatedZoneId(pendingZoneId);
+                    }
                 });
             });
             return;

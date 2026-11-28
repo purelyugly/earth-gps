@@ -166,8 +166,8 @@ On Windows: `.\gradlew.bat test build`
 
 Use the loader-specific JARs:
 
-- `fabric/build/libs/earthgps-fabric-1.0.1+mc26.3.jar`
-- `neoforge/build/libs/earthgps-neoforge-1.0.1+mc26.3.jar`
+- `fabric/build/libs/earthgps-fabric-1.0.0+mc26.3.jar`
+- `neoforge/build/libs/earthgps-neoforge-1.0.0+mc26.3.jar`
 
 ## License and credits
 

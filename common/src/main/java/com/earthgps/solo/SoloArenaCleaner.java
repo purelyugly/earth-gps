@@ -29,6 +29,14 @@ import java.util.stream.Stream;
  */
 public final class SoloArenaCleaner {
     private static final Pattern MCA_PATTERN = Pattern.compile("^r\\.(-?\\d+)\\.(-?\\d+)\\.mca$");
+    private static final String[] REGION_SUBDIRS = {"region", "entities", "poi"};
+
+    static List<Path> overworldStorageRoots(Path worldDir) {
+        return List.of(
+                worldDir.resolve("dimensions").resolve("minecraft").resolve("overworld"),
+                worldDir
+        );
+    }
 
     private record PendingCleanup(int id, int minRx, int maxRx, int minRz, int maxRz) {}
 
@@ -81,7 +89,14 @@ public final class SoloArenaCleaner {
     }
 
     private static void purgeStaleSoloFilesOnStart(Path worldDir) {
-        if (worldDir == null) return;
+        int deleted = purgeStaleSoloFiles(worldDir);
+        if (deleted > 0) {
+            EarthGpsServices.LOGGER.info("Purged {} stale GeoGuessing Solo region file(s) on startup", deleted);
+        }
+    }
+
+    static int purgeStaleSoloFiles(Path worldDir) {
+        if (worldDir == null) return 0;
         Path zonesRoot = worldDir.resolve(ZoneManifestStore.ZONES_DIR);
         if (Files.isDirectory(zonesRoot)) {
             try (Stream<Path> dirs = Files.list(zonesRoot)) {
@@ -90,25 +105,25 @@ public final class SoloArenaCleaner {
             } catch (IOException ignored) {}
         }
         int deleted = 0;
-        for (String sub : new String[]{"region", "entities", "poi"}) {
-            Path dir = worldDir.resolve(sub);
-            if (!Files.isDirectory(dir)) continue;
-            try (Stream<Path> files = Files.list(dir)) {
-                for (Path p : files.toList()) {
-                    Matcher m = MCA_PATTERN.matcher(p.getFileName().toString());
-                    if (!m.matches()) continue;
-                    int rx = Integer.parseInt(m.group(1));
-                    int rz = Integer.parseInt(m.group(2));
-                    if (Math.abs(rx) <= 2 && Math.abs(rz) <= 2) continue;
-                    try {
-                        if (Files.deleteIfExists(p)) deleted++;
-                    } catch (IOException ignored) {}
-                }
-            } catch (IOException ignored) {}
+        for (Path storageRoot : overworldStorageRoots(worldDir)) {
+            for (String sub : REGION_SUBDIRS) {
+                Path dir = storageRoot.resolve(sub);
+                if (!Files.isDirectory(dir)) continue;
+                try (Stream<Path> files = Files.list(dir)) {
+                    for (Path p : files.toList()) {
+                        Matcher m = MCA_PATTERN.matcher(p.getFileName().toString());
+                        if (!m.matches()) continue;
+                        int rx = Integer.parseInt(m.group(1));
+                        int rz = Integer.parseInt(m.group(2));
+                        if (Math.abs(rx) <= 2 && Math.abs(rz) <= 2) continue;
+                        try {
+                            if (Files.deleteIfExists(p)) deleted++;
+                        } catch (IOException ignored) {}
+                    }
+                } catch (IOException ignored) {}
+            }
         }
-        if (deleted > 0) {
-            EarthGpsServices.LOGGER.info("Purged {} stale GeoGuessing Solo region file(s) on startup", deleted);
-        }
+        return deleted;
     }
 
     public synchronized void scheduleCleanup(MinecraftServer server, WorldGeoConfig worldConfig, List<GeoZone> zones) {
@@ -188,23 +203,8 @@ public final class SoloArenaCleaner {
             for (PendingCleanup entry : batch) {
                 Path zoneDir = worldDir.resolve(ZoneManifestStore.ZONES_DIR).resolve("zone_" + entry.id());
                 deleteDirectoryQuietly(zoneDir);
-                boolean allCleared = !Files.exists(zoneDir);
-                for (String sub : new String[]{"region", "entities", "poi"}) {
-                    Path dir = worldDir.resolve(sub);
-                    for (int rx = entry.minRx(); rx <= entry.maxRx(); rx++) {
-                        for (int rz = entry.minRz(); rz <= entry.maxRz(); rz++) {
-                            // Never touch the protected MatchLobby region files around (0, 0).
-                            if (Math.abs(rx) <= 2 && Math.abs(rz) <= 2) continue;
-                            Path mca = dir.resolve("r." + rx + "." + rz + ".mca");
-                            try {
-                                Files.deleteIfExists(mca);
-                            } catch (IOException ignored) {}
-                            if (Files.exists(mca)) {
-                                allCleared = false;
-                            }
-                        }
-                    }
-                }
+                boolean allCleared = !Files.exists(zoneDir)
+                        && deleteRegionRange(worldDir, entry.minRx(), entry.maxRx(), entry.minRz(), entry.maxRz());
                 if (allCleared) {
                     fullyCleared.add(entry.id());
                 }
@@ -220,13 +220,41 @@ public final class SoloArenaCleaner {
         }
     }
 
+    static boolean deleteRegionRange(Path worldDir, int minRx, int maxRx, int minRz, int maxRz) {
+        boolean allCleared = true;
+        for (Path storageRoot : overworldStorageRoots(worldDir)) {
+            for (String sub : REGION_SUBDIRS) {
+                Path dir = storageRoot.resolve(sub);
+                if (!Files.isDirectory(dir)) continue;
+                for (int rx = minRx; rx <= maxRx; rx++) {
+                    for (int rz = minRz; rz <= maxRz; rz++) {
+                        // Never touch the protected MatchLobby region files around (0, 0).
+                        if (Math.abs(rx) <= 2 && Math.abs(rz) <= 2) continue;
+                        Path mca = dir.resolve("r." + rx + "." + rz + ".mca");
+                        try {
+                            Files.deleteIfExists(mca);
+                        } catch (IOException ignored) {}
+                        if (Files.exists(mca)) {
+                            allCleared = false;
+                        }
+                    }
+                }
+            }
+        }
+        return allCleared;
+    }
+
     private static boolean anyChunkLoaded(ServerLevel level, PendingCleanup entry) {
         for (int rx = entry.minRx(); rx <= entry.maxRx(); rx++) {
             for (int rz = entry.minRz(); rz <= entry.maxRz(); rz++) {
-                int centerChunkX = (rx << 5) + 16;
-                int centerChunkZ = (rz << 5) + 16;
-                if (level.getChunkSource().getChunkNow(centerChunkX, centerChunkZ) != null) {
-                    return true;
+                int baseChunkX = rx << 5;
+                int baseChunkZ = rz << 5;
+                for (int dx = 0; dx < 32; dx += 4) {
+                    for (int dz = 0; dz < 32; dz += 4) {
+                        if (level.getChunkSource().getChunkNow(baseChunkX + dx, baseChunkZ + dz) != null) {
+                            return true;
+                        }
+                    }
                 }
             }
         }

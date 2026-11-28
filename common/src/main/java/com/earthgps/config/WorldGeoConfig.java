@@ -130,6 +130,8 @@ public final class WorldGeoConfig {
         }
     }
 
+    public static final int MAX_SOLO_ZONE_ID = 29 * 29 - 1;
+
     private record CacheSnapshot(Path worldDir, WorldInfo info) {}
 
     private volatile CacheSnapshot snapshot = null;
@@ -142,7 +144,7 @@ public final class WorldGeoConfig {
         return allocated;
     }
 
-    public synchronized int allocateLowestUnusedZoneId(WorldInfo info, Set<Integer> inUse) {
+    public synchronized int allocateNextUnusedZoneId(WorldInfo info, Set<Integer> inUse, int startFrom) {
         Set<Integer> used = new HashSet<>();
         if (info != null) {
             for (GeoZone z : info.zones()) {
@@ -152,12 +154,15 @@ public final class WorldGeoConfig {
         if (inUse != null) {
             used.addAll(inUse);
         }
-        int id = 1;
-        while (used.contains(id) && id < 29 * 29) {
-            id++;
+        int start = (startFrom >= 1 && startFrom <= MAX_SOLO_ZONE_ID) ? startFrom : 1;
+        for (int step = 0; step < MAX_SOLO_ZONE_ID; step++) {
+            int candidate = ((start - 1 + step) % MAX_SOLO_ZONE_ID) + 1;
+            if (!used.contains(candidate)) {
+                reservedMaxZoneId = Math.max(reservedMaxZoneId, candidate);
+                return candidate;
+            }
         }
-        reservedMaxZoneId = Math.max(reservedMaxZoneId, id);
-        return id;
+        return MAX_SOLO_ZONE_ID + 1;
     }
 
     public synchronized void resetReservedZoneId(WorldInfo info) {

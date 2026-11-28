@@ -2,6 +2,7 @@ package com.earthgps.arnis;
 
 import com.earthgps.EarthGpsContext;
 import com.earthgps.config.GeoZone;
+import com.earthgps.config.WorldGeoConfig;
 import com.earthgps.i18n.ModMessages;
 import com.earthgps.net.ArnisPayloads;
 import com.earthgps.net.ServerNotifier;
@@ -56,26 +57,15 @@ public final class ArnisGenerationService implements AutoCloseable {
         return hostConfig.isAvailable() || !workerRegistry.listRemoteWorkers().isEmpty();
     }
 
-    public int generateSoloArea(ServerPlayer player, double lat, double lon) {
-        return generateSoloArea(player, lat, lon, hostConfig.defaultTileSize(), java.util.Set.of());
-    }
-
-    public int generateSoloArea(ServerPlayer player, double lat, double lon, int sizeBlocks, java.util.Set<Integer> reservedIds) {
-        return generateSoloArea(player, lat, lon, sizeBlocks, reservedIds, false);
-    }
-
     public int generateSoloArea(ServerPlayer player, double lat, double lon, int sizeBlocks,
-                                java.util.Set<Integer> reservedIds, boolean forceWinter) {
-        return generateSoloArea(player, lat, lon, sizeBlocks, reservedIds, forceWinter, false);
-    }
-
-    public int generateSoloArea(ServerPlayer player, double lat, double lon, int sizeBlocks,
-                                java.util.Set<Integer> reservedIds, boolean forceWinter, boolean postApocalyptic) {
+                                java.util.Set<Integer> reservedIds, int startZoneId,
+                                boolean forceWinter, boolean postApocalyptic) {
         MinecraftServer server = ServerMc.serverOf(player);
         if (!MatchLobby.contains(player.level()) || !ServerMc.isSingleplayerOwner(server, player)
                 || !hostConfig.isAvailable() || isBusy()) return -1;
-        int id = ctx.worldConfig().allocateLowestUnusedZoneId(ctx.worldConfig().getWorldInfo(server), reservedIds);
-        if (id >= 29 * 29) return -1;
+        int id = ctx.worldConfig().allocateNextUnusedZoneId(
+                ctx.worldConfig().getWorldInfo(server), reservedIds, startZoneId);
+        if (id > WorldGeoConfig.MAX_SOLO_ZONE_ID) return -1;
         int offsetX = id % 29 * GeoZone.ZONE_STRIDE_BLOCKS;
         int offsetZ = id / 29 * GeoZone.ZONE_STRIDE_BLOCKS;
         int size = sizeBlocks > 0 ? sizeBlocks : hostConfig.defaultTileSize();

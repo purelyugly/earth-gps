@@ -1,6 +1,7 @@
 package com.earthgps.solo;
 
 import com.earthgps.config.GeoZone;
+import com.earthgps.config.WorldGeoConfig;
 import com.earthgps.net.SoloRoundPayloads;
 import com.earthgps.net.SoloRoundPayloads.GameMode;
 import com.earthgps.net.SoloRoundPayloads.LocationPool;
@@ -46,10 +47,20 @@ final class SoloWorldHistory extends SavedData {
     private final List<String> locations = new ArrayList<>();
     private final List<Score> classicRecords = new ArrayList<>();
     private final List<Score> streakRecords = new ArrayList<>();
+    private int nextZoneId = 1;
     private boolean initialized;
 
     static SoloWorldHistory get(ServerLevel level) {
         return level.getDataStorage().computeIfAbsent(TYPE);
+    }
+
+    int nextZoneId() {
+        return nextZoneId;
+    }
+
+    void recordAllocatedZoneId(int zoneId) {
+        nextZoneId = (zoneId >= WorldGeoConfig.MAX_SOLO_ZONE_ID || zoneId < 1) ? 1 : zoneId + 1;
+        setDirty();
     }
 
     void importLegacyZones(List<GeoZone> zones) {
@@ -177,6 +188,7 @@ final class SoloWorldHistory extends SavedData {
             scores.add(entry);
         }
         tag.put("records", scores);
+        tag.putInt("next_zone_id", nextZoneId);
         return tag;
     }
 
@@ -185,6 +197,14 @@ final class SoloWorldHistory extends SavedData {
         ListTag locs = tag.getListOrEmpty("locations");
         for (int i = 0; i < locs.size(); i++) {
             locs.getString(i).ifPresent(history.locations::add);
+        }
+        int loadedNextZone = tag.getIntOr("next_zone_id", 0);
+        if (loadedNextZone >= 1 && loadedNextZone <= WorldGeoConfig.MAX_SOLO_ZONE_ID) {
+            history.nextZoneId = loadedNextZone;
+        } else if (!history.locations.isEmpty()) {
+            // Worlds upgraded from <= 1.0.1 have no saved cursor; advance past earlier slots
+            // so the next round avoids stale Distant Horizons LODs cached at zone_1.
+            history.nextZoneId = (history.locations.size() % WorldGeoConfig.MAX_SOLO_ZONE_ID) + 1;
         }
         ListTag recordsList = tag.getListOrEmpty("records");
         for (int i = 0; i < recordsList.size(); i++) {

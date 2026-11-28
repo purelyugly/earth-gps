@@ -190,4 +190,16 @@ class WorldGeoConfigTest {
         assertEquals(2, info.zones().get(0).id());
         assertTrue(Files.exists(ZoneManifestStore.manifestPathForZone(worldDir, 2)));
     }
+
+    @Test
+    void allocateNextUnusedZoneIdAdvancesFromCursorAndWrapsCleanly() {
+        WorldGeoConfig config = new WorldGeoConfig();
+
+        assertEquals(5, config.allocateNextUnusedZoneId(null, Set.of(1, 2), 5));
+        assertEquals(6, config.allocateNextUnusedZoneId(null, Set.of(5), 5));
+        assertEquals(1, config.allocateNextUnusedZoneId(null, Set.of(WorldGeoConfig.MAX_SOLO_ZONE_ID),
+                WorldGeoConfig.MAX_SOLO_ZONE_ID));
+        assertEquals(2, config.allocateNextUnusedZoneId(null, Set.of(WorldGeoConfig.MAX_SOLO_ZONE_ID, 1),
+                WorldGeoConfig.MAX_SOLO_ZONE_ID));
+    }
 }
