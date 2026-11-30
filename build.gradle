@@ -2,6 +2,7 @@ plugins {
     id 'java'
     id 'net.neoforged.moddev' version "${moddev_version}" apply false
     id 'net.fabricmc.fabric-loom' version "${fabric_loom_version}" apply false
+    id 'me.modmuss50.mod-publish-plugin' version "${mod_publish_plugin_version}"
 }
 
 allprojects {
@@ -41,5 +42,76 @@ subprojects {
         from(rootProject.file('licenses')) {
             into 'licenses'
         }
+    }
+}
+
+def fabricJar = project(':fabric').tasks.named('jar', Jar).flatMap { it.archiveFile }
+def neoForgeJar = project(':neoforge').tasks.named('jar', Jar).flatMap { it.archiveFile }
+def releaseTypeProp = providers.environmentVariable('RELEASE_TYPE').orElse('STABLE').map {
+    me.modmuss50.mpp.ReleaseType.valueOf(it.toUpperCase(Locale.ROOT))
+}
+
+publishMods {
+    dryRun = providers.environmentVariable('DRY_RUN').map { it.toBoolean() }.orElse(false)
+    changelog = providers.environmentVariable('RELEASE_CHANGELOG')
+            .orElse("EarthGPS ${mod_version} for Minecraft ${minecraft_version}.")
+    type = releaseTypeProp
+
+    def mrOptions = modrinthOptions {
+        projectId = modrinth_project_id
+        accessToken = providers.environmentVariable('MODRINTH_TOKEN')
+        minecraftVersions.add(minecraft_version)
+    }
+
+    def cfOptions = curseforgeOptions {
+        projectId = curseforge_project_id
+        projectSlug = curseforge_project_slug
+        accessToken = providers.environmentVariable('CURSEFORGE_TOKEN')
+        minecraftVersions.add(minecraft_version)
+        javaVersions.add(JavaVersion.toVersion(java_version.toInteger()))
+        clientRequired = true
+        serverRequired = true
+    }
+
+    modrinth('modrinthFabric') {
+        from mrOptions
+        file = fabricJar
+        version = "${mod_version}+mc${minecraft_version}-fabric"
+        displayName = "${mod_name} ${mod_version} (Fabric ${minecraft_version})"
+        modLoaders.add('fabric')
+        requires('fabric-api')
+    }
+
+    modrinth('modrinthNeoForge') {
+        from mrOptions
+        file = neoForgeJar
+        version = "${mod_version}+mc${minecraft_version}-neoforge"
+        displayName = "${mod_name} ${mod_version} (NeoForge ${minecraft_version})"
+        modLoaders.add('neoforge')
+    }
+
+    curseforge('curseforgeFabric') {
+        from cfOptions
+        file = fabricJar
+        displayName = "${mod_name} ${mod_version} (Fabric ${minecraft_version})"
+        modLoaders.add('fabric')
+        requires('fabric-api')
+    }
+
+    curseforge('curseforgeNeoForge') {
+        from cfOptions
+        file = neoForgeJar
+        displayName = "${mod_name} ${mod_version} (NeoForge ${minecraft_version})"
+        modLoaders.add('neoforge')
+    }
+
+    github {
+        repository = github_repository
+        accessToken = providers.environmentVariable('GITHUB_TOKEN')
+        commitish = providers.environmentVariable('GITHUB_SHA').orElse('main')
+        tagName = "v${mod_version}"
+        displayName = "${mod_name} ${mod_version}"
+        file = fabricJar
+        additionalFiles.from(neoForgeJar)
     }
 }

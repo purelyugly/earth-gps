@@ -202,8 +202,6 @@ final class SoloWorldHistory extends SavedData {
         if (loadedNextZone >= 1 && loadedNextZone <= WorldGeoConfig.MAX_SOLO_ZONE_ID) {
             history.nextZoneId = loadedNextZone;
         } else if (!history.locations.isEmpty()) {
-            // Worlds upgraded from <= 1.0.1 have no saved cursor; advance past earlier slots
-            // so the next round avoids stale Distant Horizons LODs cached at zone_1.
             history.nextZoneId = (history.locations.size() % WorldGeoConfig.MAX_SOLO_ZONE_ID) + 1;
         }
         ListTag recordsList = tag.getListOrEmpty("records");

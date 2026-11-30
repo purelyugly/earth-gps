@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://modrinth.com/mod/earthgps">Modrinth</a> ·
+  <a href="https://www.curseforge.com/minecraft/mc-mods/earthgps">CurseForge</a> ·
   <a href="#in-game">In game</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#your-first-world">Getting started</a> ·
@@ -50,7 +51,7 @@ Map data: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyrigh
 
 ## Installation
 
-Download packaged builds from [Modrinth](https://modrinth.com/mod/earthgps) or [GitHub Releases](https://github.com/purelyugly/earth-gps/releases), or [build the mod from source](#building-from-source).
+Download packaged builds from [Modrinth](https://modrinth.com/mod/earthgps), [CurseForge](https://www.curseforge.com/minecraft/mc-mods/earthgps), or [GitHub Releases](https://github.com/purelyugly/earth-gps/releases), or [build the mod from source](#building-from-source).
 
 You need Java 25 and one of:
 
